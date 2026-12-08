@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "seed": 20261208,
+  "requested": 160,
+  "minimum_per_stratum": 5,
+  "population": 786,
+  "sampled": 160,
+  "left_out_of_the_frame_E5": 7,
+  "strata": {
+    "coupled applications": {
+      "size": 256,
+      "sampled": 47
+    },
+    "excluded": {
+      "size": 212,
+      "sampled": 43
+    },
+    "for or about metaheuristics": {
+      "size": 34,
+      "sampled": 7
+    },
+    "graph search and similarity": {
+      "size": 28,
+      "sampled": 6
+    },
+    "learning and enrichment": {
+      "size": 46,
+      "sampled": 9
+    },
+    "maintenance": {
+      "size": 14,
+      "sampled": 5
+    },
+    "matching and alignment": {
+      "size": 186,
+      "sampled": 38
+    },
+    "structures as individuals": {
+      "size": 10,
+      "sampled": 5
+    }
+  },
+  "labels_under_test": {
+    "ai": 158,
+    "rule": 0,
+    "human": 2
+  }
+}

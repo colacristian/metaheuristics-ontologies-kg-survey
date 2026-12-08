@@ -1,0 +1,240 @@
+SEARCH QUERIES
+==============
+
+This file lists every query used in the review: first the database queries
+reported in Appendix A of the manuscript, then the queries that the scripts in
+this repository send to open bibliographic sources.
+
+Last updated: 8 December 2026.
+
+
+1. Queries reported in the manuscript (Appendix A)
+--------------------------------------------------
+
+Run by the authors in Scopus and in the Web of Science Core Collection. These
+two databases need a subscription; the scripts in this repository do not query
+them, but merge the record lists exported from them (option --add).
+
+The primary-study queries were run again on 8 December 2026, and the records of
+that day are the ones in the corpus: 543 records exported from Scopus (CSV) and
+398 from the Web of Science (tab-delimited, full record). The numbers in
+brackets below are those of the first run, on 3 December 2026 (supplementary
+query on 4 December 2026).
+
+S  = ontolog* OR "knowledge graph*" OR "semantic network*"
+
+M  = "evolutionary algorithm*" OR "evolutionary comput*" OR
+     "evolutionary optimi*" OR "evolutionary approach*" OR
+     "genetic algorithm*" OR "genetic programming" OR
+     "grammatical evolution" OR metaheuristic* OR
+     "meta-heuristic*" OR "swarm intelligence" OR
+     "particle swarm" OR "ant colony" OR
+     "simulated annealing" OR "nature-inspired" OR
+     "bio-inspired" OR "biologically inspired" OR memetic OR
+     "differential evolution" OR "bee colony" OR
+     "firefly algorithm" OR "grey wolf" OR "cuckoo search" OR
+     "tabu search" OR "harmony search" OR
+     "estimation of distribution" OR "evolution strateg*" OR
+     "coevolution*" OR "co-evolution*" OR
+     "multi-objective evolutionary" OR
+     "multiobjective evolutionary" OR "evolutionary ontolog*"
+
+M' = M without "coevolution*" and "co-evolution*"
+
+Primary studies, Scopus (577 records):
+  ( TITLE(S) OR AUTHKEY(S) ) AND ( TITLE(M) OR AUTHKEY(M) )
+  AND LANGUAGE(english) AND PUBYEAR < 2027
+  AND NOT ( TITLE("gene ontology") OR AUTHKEY("gene ontology") )
+
+Primary studies, Web of Science Core Collection (398 records):
+  ( (TI=(S) OR AK=(S)) AND (TI=(M) OR AK=(M))
+    AND LA=(English) AND PY=(1900-2026) )
+  NOT ( TI=("gene ontology") OR AK=("gene ontology") )
+
+Supplementary, Scopus, 4 December 2026:
+  the primary Scopus query without its last line, the
+  "gene ontology" exclusion: 642 records, against 578 for
+  the primary query on the same day (64 further records)
+
+Surveys, Scopus (29 records):
+  TITLE-ABS-KEY( (S) AND (M) )
+  AND TITLE(survey OR review OR overview OR "state of the art"
+            OR taxonomy)
+  AND PUBYEAR > 2018 AND PUBYEAR < 2027
+
+Surveys, Web of Science Core Collection (22 records):
+  TS=( (S) AND (M') )
+  AND TI=(survey OR review OR overview OR "state of the art"
+          OR taxonomy)
+  AND PY=(2019-2026)
+
+
+2. Queries of the open-source pipeline (scripts/build_corpus.py)
+----------------------------------------------------------------
+
+In the search of 8 December 2026 two open sources were used, OpenAlex and
+Europe PMC:
+
+  python3 scripts/build_corpus.py --search-only --sources openalex,europepmc
+          --add scopus.csv wos.txt
+
+Semantic Scholar and DBLP were tried on the same day and not used. Semantic
+Scholar answered 429 (too many requests) to requests made without an API key,
+after waits of up to 80 seconds. DBLP answered its search interface with a
+"Making sure you're not a bot" page, which the script does not go around. The
+query forms for both are kept below because the script still supports them.
+
+The script reads its terms from scripts/appendix_M.txt, reproduced below.
+Blocks S, M and X are the terms of Appendix A. Blocks S+ and M+ are extension
+terms added on 8 December 2026; they are used unless the script is run with
+--base-query.
+
+----- scripts/appendix_M.txt -----
+M  = "evolutionary algorithm*" OR "evolutionary comput*" OR
+     "evolutionary optimi*" OR "evolutionary approach*" OR
+     "genetic algorithm*" OR "genetic programming" OR
+     "grammatical evolution" OR metaheuristic* OR
+     "meta-heuristic*" OR "swarm intelligence" OR
+     "particle swarm" OR "ant colony" OR
+     "simulated annealing" OR "nature-inspired" OR
+     "bio-inspired" OR "biologically inspired" OR memetic OR
+     "differential evolution" OR "bee colony" OR
+     "firefly algorithm" OR "grey wolf" OR "cuckoo search" OR
+     "tabu search" OR "harmony search" OR
+     "estimation of distribution" OR "evolution strateg*" OR
+     "coevolution*" OR "co-evolution*" OR
+     "multi-objective evolutionary" OR
+     "multiobjective evolutionary" OR "evolutionary ontolog*"
+
+S  = ontolog* OR "knowledge graph*" OR "semantic network*"
+
+X  = "gene ontology"
+
+# Extension terms, added on 8 December 2026. build_corpus.py uses them unless
+# it is run with --base-query. The blocks M, S and X above are the query of
+# Appendix A of the manuscript and are unchanged.
+
+S+ = "linked data" OR "entity alignment" OR "description logic*" OR
+     "semantic web" OR SPARQL OR "link discovery" OR "RDF graph*" OR
+     "RDF data" OR "OWL ontolog*" OR "OWL axiom*" OR "triple store*"
+
+M+ = "local search" OR "hill climbing" OR "variable neighbo*" OR
+     "iterated local search" OR "large neighbo*" OR
+     "greedy randomized adaptive" OR "stochastic search" OR "CMA-ES" OR
+     "evolutionary search" OR "evolutionary learning" OR
+     "evolutionary multitasking" OR "evolutionary multi-objective" OR
+     "genetic logic programming" OR "gene expression programming" OR
+     "cultural algorithm*" OR "swarm optimi*" OR "swarm algorithm*" OR
+     "swarm-based" OR pheromone* OR "artificial immune" OR
+     "immune algorithm*" OR "brain storm optimi*" OR "whale optimi*" OR
+     "bat algorithm" OR "biogeography-based" OR "gravitational search" OR
+     "teaching-learning-based" OR "artificial fish" OR "moth-flame" OR
+     "NSGA*" OR "MOEA*" OR neuroevolution*
+----- end of scripts/appendix_M.txt -----
+
+How the open-source search differs from the queries of section 1:
+
+  * Field. The terms must occur in the title. Author keywords, which Scopus
+    and Web of Science search as well, are not available in a comparable form
+    in the open sources. With --fields title_abstract the terms may occur in
+    the title or the abstract.
+  * One rule for all sources. Each source has its own query syntax and its own
+    idea of what a phrase or a wildcard is. The script therefore asks each
+    source a broad question and then applies one rule to every record that
+    comes back: the title must contain a structure term (S, S+) and a
+    metaheuristic term (M, M+) and no exclusion term (X). The rule is the
+    class Rule in scripts/build_corpus.py.
+  * Language and year. Only the OpenAlex query restricts the language to
+    English. No source is restricted by year.
+  * The result sets are therefore not the same as those of section 1, and the
+    counts of the manuscript cannot be expected from this search.
+
+2.1 OpenAlex (https://api.openalex.org/?oql=...)
+
+Each query is one line; it is wrapped here for reading. The script builds it
+with the function build_oql.
+
+Base query (--base-query):
+
+  get works with ((ontolog* OR "knowledge graph*" OR "semantic network*")
+  AND ("evolutionary algorithm*" OR "evolutionary comput*" OR "evolutionary
+  optimi*" OR "evolutionary approach*" OR "genetic algorithm*" OR stemmed
+  "genetic programming" OR stemmed "grammatical evolution" OR metaheuristic*
+  OR "meta-heuristic*" OR stemmed "swarm intelligence" OR stemmed "particle
+  swarm" OR stemmed "ant colony" OR stemmed "simulated annealing" OR stemmed
+  "nature-inspired" OR stemmed "bio-inspired" OR stemmed "biologically
+  inspired" OR memetic OR stemmed "differential evolution" OR stemmed "bee
+  colony" OR stemmed "firefly algorithm" OR stemmed "grey wolf" OR stemmed
+  "cuckoo search" OR stemmed "tabu search" OR stemmed "harmony search" OR
+  stemmed "estimation of distribution" OR "evolution strateg*" OR
+  coevolution* OR "co-evolution*" OR stemmed "multi-objective evolutionary"
+  OR stemmed "multiobjective evolutionary" OR "evolutionary ontolog*") NOT
+  "gene ontology") in the title where language is [English](en)
+
+Base and extension terms (default):
+
+  get works with ((ontolog* OR "knowledge graph*" OR "semantic network*" OR
+  stemmed "linked data" OR stemmed "entity alignment" OR "description
+  logic*" OR stemmed "semantic web" OR SPARQL OR stemmed "link discovery" OR
+  "RDF graph*" OR stemmed "RDF data" OR "OWL ontolog*" OR "OWL axiom*" OR
+  "triple store*") AND ("evolutionary algorithm*" OR "evolutionary comput*"
+  OR "evolutionary optimi*" OR "evolutionary approach*" OR "genetic
+  algorithm*" OR stemmed "genetic programming" OR stemmed "grammatical
+  evolution" OR metaheuristic* OR "meta-heuristic*" OR stemmed "swarm
+  intelligence" OR stemmed "particle swarm" OR stemmed "ant colony" OR
+  stemmed "simulated annealing" OR stemmed "nature-inspired" OR stemmed
+  "bio-inspired" OR stemmed "biologically inspired" OR memetic OR stemmed
+  "differential evolution" OR stemmed "bee colony" OR stemmed "firefly
+  algorithm" OR stemmed "grey wolf" OR stemmed "cuckoo search" OR stemmed
+  "tabu search" OR stemmed "harmony search" OR stemmed "estimation of
+  distribution" OR "evolution strateg*" OR coevolution* OR "co-evolution*"
+  OR stemmed "multi-objective evolutionary" OR stemmed "multiobjective
+  evolutionary" OR "evolutionary ontolog*" OR stemmed "local search" OR
+  stemmed "hill climbing" OR "variable neighbo*" OR stemmed "iterated local
+  search" OR "large neighbo*" OR stemmed "greedy randomized adaptive" OR
+  stemmed "stochastic search" OR stemmed "CMA-ES" OR stemmed "evolutionary
+  search" OR stemmed "evolutionary learning" OR stemmed "evolutionary
+  multitasking" OR stemmed "evolutionary multi-objective" OR stemmed
+  "genetic logic programming" OR stemmed "gene expression programming" OR
+  "cultural algorithm*" OR "swarm optimi*" OR "swarm algorithm*" OR stemmed
+  "swarm-based" OR pheromone* OR stemmed "artificial immune" OR "immune
+  algorithm*" OR "brain storm optimi*" OR "whale optimi*" OR stemmed "bat
+  algorithm" OR stemmed "biogeography-based" OR stemmed "gravitational
+  search" OR stemmed "teaching-learning-based" OR stemmed "artificial fish"
+  OR stemmed "moth-flame" OR NSGA* OR MOEA* OR neuroevolution*) NOT "gene
+  ontology") in the title where language is [English](en)
+
+2.2 Semantic Scholar (graph/v1/paper/search/bulk)
+
+The metaheuristic terms are sent in groups of 15, each group combined with the
+structure terms, in the bulk-search syntax ( | is OR, + is AND, * is a prefix
+wildcard). Pattern, with the base terms:
+
+  (ontolog* | (knowledge + graph*) | (semantic + network*))
+  + ( (evolutionary + algorithm*) | (evolutionary + comput*) | ...
+      | "genetic programming" | metaheuristic* | ... )
+
+2.3 DBLP (search/publ/api)
+
+DBLP has prefix search and no phrases. One query is sent for each
+metaheuristic term, in the form
+
+  ontolog|knowledge|semantic <words of the metaheuristic term>
+
+(with the extension terms the first part also contains
+linked|entity|description|sparql|link|rdf|owl|triple). The title rule then
+removes what does not belong.
+
+2.4 Europe PMC (webservices/rest/search)
+
+The metaheuristic terms are sent in groups of 20, in the form
+
+  (TITLE:ontolog* OR (TITLE:knowledge AND TITLE:graph*) OR
+   (TITLE:semantic AND TITLE:network*))
+  AND ( (TITLE:evolutionary AND TITLE:algorithm*) OR ... )
+
+2.5 Record of each run
+
+The exact strings sent in a run, its date, and the number of records each
+source returned and kept are written by the script to corpus/search_log.json.
+That file, and not this one, is the record of a particular search.

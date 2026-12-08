@@ -1,0 +1,9 @@
+Date: 2026-12-08
+Records from OpenAlex: 466 returned, 463 kept
+Records from Europe PMC: 44 returned, 20 kept
+Records from scopus.csv: 543 returned, 543 kept
+Records from wos.txt: 398 returned, 398 kept
+Records identified in total: 1424
+Duplicates removed: 631
+Unique records: 793
+Full texts: not sought in this run (--search-only)

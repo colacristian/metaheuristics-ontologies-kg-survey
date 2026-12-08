@@ -1,0 +1,25 @@
+# publishers' texts: abstracts and full texts are fetched again by the scripts
+corpus/records_all.csv
+corpus/records_with_full_text.csv
+corpus/records_not_retrieved.csv
+corpus/pdfs/
+corpus/text/
+validation/coder_A.csv
+validation/coder_B.csv
+retrieval_log.csv
+to_open_manually.md
+
+# local files
+__pycache__/
+*.pyc
+.DS_Store
+
+# raw exports from the subscription databases (licence: not redistributed)
+scopus*.csv
+wos*.txt
+savedrecs*.txt
+
+# AI screening notes with short quotations from abstracts
+corpus/ai_screening_raw.csv
+
+_to_delete/

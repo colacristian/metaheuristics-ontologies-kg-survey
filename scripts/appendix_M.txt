@@ -1,0 +1,40 @@
+M  = "evolutionary algorithm*" OR "evolutionary comput*" OR
+     "evolutionary optimi*" OR "evolutionary approach*" OR
+     "genetic algorithm*" OR "genetic programming" OR
+     "grammatical evolution" OR metaheuristic* OR
+     "meta-heuristic*" OR "swarm intelligence" OR
+     "particle swarm" OR "ant colony" OR
+     "simulated annealing" OR "nature-inspired" OR
+     "bio-inspired" OR "biologically inspired" OR memetic OR
+     "differential evolution" OR "bee colony" OR
+     "firefly algorithm" OR "grey wolf" OR "cuckoo search" OR
+     "tabu search" OR "harmony search" OR
+     "estimation of distribution" OR "evolution strateg*" OR
+     "coevolution*" OR "co-evolution*" OR
+     "multi-objective evolutionary" OR
+     "multiobjective evolutionary" OR "evolutionary ontolog*"
+
+S  = ontolog* OR "knowledge graph*" OR "semantic network*"
+
+X  = "gene ontology"
+
+# Extension terms, added on 8 December 2026. build_corpus.py uses them unless
+# it is run with --base-query. The blocks M, S and X above are the query of
+# Appendix A of the manuscript and are unchanged.
+
+S+ = "linked data" OR "entity alignment" OR "description logic*" OR
+     "semantic web" OR SPARQL OR "link discovery" OR "RDF graph*" OR
+     "RDF data" OR "OWL ontolog*" OR "OWL axiom*" OR "triple store*"
+
+M+ = "local search" OR "hill climbing" OR "variable neighbo*" OR
+     "iterated local search" OR "large neighbo*" OR
+     "greedy randomized adaptive" OR "stochastic search" OR "CMA-ES" OR
+     "evolutionary search" OR "evolutionary learning" OR
+     "evolutionary multitasking" OR "evolutionary multi-objective" OR
+     "genetic logic programming" OR "gene expression programming" OR
+     "cultural algorithm*" OR "swarm optimi*" OR "swarm algorithm*" OR
+     "swarm-based" OR pheromone* OR "artificial immune" OR
+     "immune algorithm*" OR "brain storm optimi*" OR "whale optimi*" OR
+     "bat algorithm" OR "biogeography-based" OR "gravitational search" OR
+     "teaching-learning-based" OR "artificial fish" OR "moth-flame" OR
+     "NSGA*" OR "MOEA*" OR neuroevolution*
