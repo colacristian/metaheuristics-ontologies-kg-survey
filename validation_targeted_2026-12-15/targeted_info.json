@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "seed_of_the_display_order": 20261215,
+  "records": 63,
+  "without_abstract": 32,
+  "without_abstract_and_without_doi": 10,
+  "label_seen_by_one_coder_in_the_flagged_review": 13,
+  "in_the_discarded_first_sample": 23,
+  "with_an_author_of_this_survey": 4,
+  "groups": {
+    "role R2": {
+      "in_the_corpus": 8,
+      "coded_blind_in_the_sample": 3,
+      "decided_by_a_person": 0,
+      "in_this_batch": 5
+    },
+    "maintenance": {
+      "in_the_corpus": 15,
+      "coded_blind_in_the_sample": 1,
+      "decided_by_a_person": 5,
+      "in_this_batch": 9
+    },
+    "graph search and similarity": {
+      "in_the_corpus": 25,
+      "coded_blind_in_the_sample": 3,
+      "decided_by_a_person": 0,
+      "in_this_batch": 22
+    },
+    "no abstract": {
+      "in_the_corpus": 38,
+      "coded_blind_in_the_sample": 6,
+      "decided_by_a_person": 0,
+      "in_this_batch": 32
+    }
+  },
+  "note": "A record can be in more than one group. Not a random sample: no accuracy is estimated from it."
+}

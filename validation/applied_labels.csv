@@ -1,0 +1,29 @@
+key,source,label_before,decision,reason,category,role,decided,screened_by,title
+W2110159944,validation sample,coupled applications,include,,matching and alignment,R1,both coders,CC; BV,An optimization ant colony algorithm for composition of semantic Web services
+W2079858755,validation sample,coupled applications,include,,matching and alignment,R1,adjudicated,CC; BV; OM,Effective Fuzzy Ontology Based Distributed Document Using Non-Dominated Ranked Genetic Algorithm
+10.1109_WKDD.2009.234,validation sample,coupled applications,include,,maintenance,R1,adjudicated,CC; BV; OM,Ontology-oriented Petri Net model of semantics service composition
+W2885767916,validation sample,coupled applications,include,,for or about metaheuristics,R3,both coders,CC; BV,ONTOLOGY-BASED TEST DATA GENERATION USING METAHEURISTICS
+W4304814464,validation sample,coupled applications,exclude,E2,,,"both coders; reasons E2 and E3, the first in the order of the codebook taken",CC; BV,Evolutionary Method Based on Artificial Bee Colony and Ontological Approach for Structural Identification of Interval Discrete Models of Objects with Distributed Parameters
+record_0506,validation sample,coupled applications,exclude,E3,,,adjudicated,CC; BV; OM,Semantic correlation for alarms classification in maintenance process
+W2155359194,validation sample,coupled applications,include,,maintenance,R1,adjudicated,CC; BV; OM,Semantic web service composition based on ant colony optimization method
+W2007143085,validation sample,coupled applications,include,,matching and alignment,R1,both coders,CC; BV,Hybrid genetic algorithm for selecting the optimal or near-optimal solution in semantic Web service composition
+W2042177407,validation sample,excluded,include,,coupled applications,R3,both coders,CC; BV,An Adaptive Multi-Agent System for Ontology Co-evolution
+W4385568193,validation sample,excluded,include,,coupled applications,R3,both coders,CC; BV,Learning Joint Relational Co-evolution in Spatial-Temporal Knowledge Graph for SMEs Supply Chain Prediction
+record_0774,validation sample,excluded,include,,learning and enrichment,R1,adjudicated,CC; BV; OM,Evolutionary Ontology Construction and Learning Mechanism for Semantic Web Service
+W19623784,validation sample,for or about metaheuristics,exclude,E2,,,adjudicated,CC; BV; OM,Bridging the Gap between Rich Supply Chain Problems and the Effective Application of Metaheuristics through Ontology-Based Modeling
+W1593306672,validation sample,graph search and similarity,include,,coupled applications,R3,adjudicated,CC; BV; OM,Application of ant-colony optimisation to compute diversified entity summarisation on semantic knowledge graphs
+10.1177_18724981251353206,validation sample,graph search and similarity,include,,coupled applications,R3,both coders,CC; BV,Application of intelligent optimization algorithm in constructing visual analysis of knowledge graph dataset
+W2039281499,validation sample,graph search and similarity,include,,coupled applications,R3,adjudicated,CC; BV; OM,An evolutionary approach for learning the weight of relations in linked data
+W142538739,validation sample,learning and enrichment,include,,matching and alignment,R1,adjudicated,CC; BV; OM,Conceptual clustering applied to ontologies: a distance-based evolutionary approach
+record_0687,validation sample,learning and enrichment,include,,matching and alignment,R1,both coders,CC; BV,GA enabled ontology for platform free dynamic semantic web
+W2145339419,validation sample,maintenance,exclude,E3,,,adjudicated,CC; BV; OM,Assessing the performance of cultural algorithms for semantic network re-engineering
+10.5829_idosi.mejsr.2014.19.8.1276,validation sample,maintenance,include,,learning and enrichment,R1,adjudicated,CC; BV; OM,Effective web based E-learning
+10.24425_ijet.2024.149530,validation sample,maintenance,include,,matching and alignment,R1,adjudicated,CC; BV; OM,Optimization of computer ontologies for e-courses in information and communication technologies
+W2913928965,validation sample,maintenance,include,,learning and enrichment,R1,adjudicated,CC; BV; OM,OWL Ontology Optimization using Constrained Multi-objective Genetic Algorithm for Reducing Load of Inference Enabled SPARQL Query Execution
+W4394910522,validation sample,matching and alignment,include,,for or about metaheuristics,R4,adjudicated,CC; BV; OM,Comprehensive Review of Population Based Metaheuristic Algorithms & Ontology Integration
+W3118902969,validation sample,matching and alignment,include,,for or about metaheuristics,R1,adjudicated,CC; BV; OM,Metaheuristics-based ontology meta-matching approaches
+W2468013040,validation sample,structures as individuals,include,,coupled applications,R3,adjudicated,CC; BV; OM,Automated Product Design and Development Using Evolutionary Ontology
+W2316748107,validation sample,structures as individuals,include,,maintenance,R1,adjudicated,CC; BV; OM,A Semantic-Based Genetic Algorithm for Sub-Ontology Evolution
+W1972350976,flagged record,coupled applications,include,,maintenance,R1,"reviewer (label visible), confirmed by the assessor",CC; OM,Semantic Web Services Composition Optimized by Multi-objective Evolutionary Algorithms
+W1579219154,flagged record,coupled applications,include,,maintenance,R1,"reviewer (label visible), confirmed by the assessor",CC; OM,Optimum Session Interval based on Particle Swarm Optimization for Generating Personalized Ontology
+W2912532874,flagged record,coupled applications,exclude,E2,,,"reviewer (label visible), confirmed by the assessor",BV; OM,Proceedings of the First International Conference on Nature Inspired Reasoning for the Semantic Web - Volume 419

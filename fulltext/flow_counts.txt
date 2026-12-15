@@ -1,0 +1,8 @@
+Date: 2026-12-08
+Record list: fulltext/records_selected.csv, used as it is (search of unknown date)
+Records identified in total: 318
+Duplicates removed: 0
+Unique records: 318
+Reports sought for retrieval: 318
+Reports not retrieved: 276
+Reports retrieved (full text available): 42

@@ -34,7 +34,11 @@ Two sets of sources are involved, and they must not be confused.
 searched by the authors with the queries of Appendix A of the manuscript
 (`search_queries.txt`, section 1). The search that counts is that of 8 December
 2026. Its results were exported (543 records from Scopus, 398 from the Web of
-Science) and merged into the corpus with `scripts/build_corpus.py --add`. The
+Science) and merged into the corpus with `scripts/build_corpus.py --add`. On
+9 December 2026 the Scopus query was corrected, because two of its terms had
+returned nothing (`search_queries.txt`, "Correction of the Scopus query"); the
+corrected query returned 579 records, and the 36 that the first export lacked
+were added with `scripts/add_export.py`, which keeps the existing keys. The
 export files themselves are not redistributed here, because the licences of the
 two databases restrict that; every record they contributed is listed, with its
 DOI and title, in `included_studies.csv` or `excluded_studies.csv`, and the
@@ -130,14 +134,19 @@ mechanisms. Algorithm families are assigned by pattern and are not exclusive.
 The reliability of the labels is measured on a stratified random sample that is
 coded independently by two people.
 
-- **Sample.** `python3 analysis.py sample --n 160`, drawn on 8 December 2026
-  from the 786 records that are not version duplicates (E5): a coder who sees one
-  record alone cannot tell that it has a twin. The strata are the seven
-  categories and the excluded records, as labelled when the sample is drawn.
-  Allocation is proportional to stratum size, with at least five records per
-  stratum, or the whole stratum when it has fewer. The seed is fixed (20261208)
-  and stored with the sample, so the draw can be repeated. `--all` codes every
-  record instead of a sample.
+- **Sample.** `python3 analysis.py sample --n 160`. Records that are version
+  duplicates (E5) are outside the frame: a coder who sees one record alone
+  cannot tell that it has a twin. The strata are the seven categories and the
+  excluded records, as labelled when the sample is drawn. Allocation is
+  proportional to stratum size, with at least five records per stratum, or the
+  whole stratum when it has fewer. The seed is fixed and stored with the
+  sample, so the draw can be repeated. `--all` codes every record instead of a
+  sample. Two samples were drawn. The first (8 December 2026, seed 20261208,
+  from 786 records) was shown to the authors with its labels during a
+  run-through of the validation tool and is not used (section 13). The sample
+  that is coded is the second (10 December 2026, seed 20261210), drawn from the
+  631 records that are in neither the first sample nor E5, with
+  `--exclude validation_first_sample_2026-12-08/sample_key.csv`.
 - **Blind coding.** Each coder receives one sheet with title, abstract, year and
   venue, in a different random order, and the codebook. The sheet shows neither
   the existing label nor the other coder's decisions. The coders do not confer.
@@ -160,6 +169,12 @@ coded independently by two people.
   accuracy.
 - **Report.** `validation_results.csv`. A statistic that cannot be computed is
   written as "n/a" with the reason.
+
+**AI re-check.** Separately from the human validation, the first sample was coded again
+on 8 December 2026 by two further instances of the AI model, each working alone
+from the codebook (`ai_recheck/`). Their agreement with each other and with the
+labels used in the survey measures the stability of the AI labels, and is
+reported as such. It is not a substitute for the two human coders.
 
 If the labels under test were themselves decided by one of the two coders, the
 comparison is not independent. The sample should be drawn, and coded, before or
@@ -213,3 +228,9 @@ recall of the search.
 | 8 December 2026 | First written version. Extension terms S+ and M+ added. Exclusion codes E1 to E4 introduced. |
 | 8 December 2026 | Search run. Sources fixed as Scopus, Web of Science, OpenAlex and Europe PMC; Semantic Scholar and DBLP dropped (not reachable as described in section 2). Record list fixed at 793 records. |
 | 8 December 2026 | AI-assisted screening added as step 2 of section 6; reason E5 (another version of an included study) introduced; validation sample drawn. |
+| 8 December 2026 | AI re-check of the validation sample added (section 8). |
+| 15 December 2026 | Validation carried out on the second sample. Blind coding by C. Cola and B. Vaduva in the validation tool (10 to 14 December), 47 disagreements settled by a third assessor without the label (15 December). Results in `validation_results.csv`. The 107 flagged records outside the sample were reviewed with the label visible, one coder each: 9 labels changed, 3 of the changes accepted by the assessor. The reference labels of the sample and the accepted changes are applied to the corpus only by decision of the authors, through the `final_*` columns. |
+| 15 December 2026 | By decision of the first author, the 28 labels on which the validation differs from the AI label (25 in the sample, 3 accepted changes among the flagged records) were written to the `final_*` columns (`validation/applied_labels.csv`, `scripts/apply_labels.py`). Corpus now 572 included, 226 excluded. The third assessor was O. Matei; he is an author of three sampled studies and decided the label of one of them (W2468013040), on which the coders had disagreed. Where both coders excluded a record for different reasons (one record), the reason that comes first in the order of the codebook was recorded. The coders' form has no domain field, so the six records they placed among the coupled applications have no domain. |
+| 15 December 2026 | The third assessor of the validation was O. Matei. He is an author of three sampled studies and settled the label of one of them (W2468013040), on which the coders had disagreed; the manuscript says so and gives the count of role R2 with the AI label kept. A targeted check was prepared for the groups whose counts the sample could not secure (`validation_tool/prepare_targeted.py`, `validation_targeted_2026-12-15/`): every included record under role R2 (8), in maintenance (15), in graph search and similarity (25) or without an abstract (38), 81 records in all, less the 18 already coded blind in the second sample or decided by a person: 63 records. The two coders code them blind in the validation tool; for the 32 without an abstract they read the publication itself, and the tool records that its link was opened. The coders know what the batch is made of and not the label of any record; 13 of the 63 labels were seen by one coder in the flagged review, and 23 were in the discarded first sample. For a study with an author of this survey among its authors (4 of the 63), that author's answer is not used and that author does not adjudicate it. The batch is not a random sample and no accuracy is estimated from it; its decisions correct labels. Reason: a review of the manuscript asked for it, because the counts of the small categories rest on few validated records. |
+| 10 December 2026 | Second validation sample. The first sample (8 December, seed 20261208) was used for a run-through of the validation tool by the authors; its answers were not readings of the records, and the run showed the labels under test for most of the sample, so it can no longer be coded blind. No result from it is reported; its export is kept as a test run. A second sample of 160 was drawn from the 631 records that are neither version duplicates (E5) nor in the first sample (seed 20261210, `analysis.py sample --exclude`). The five records added on 9 December are in this frame. The first sample being a stratified random draw from the same frame, the 631 remaining records represent the corpus, and the estimates are reported for them. The records the assistant marked as unsure and that are outside the second sample (107, after leaving out five already decided by a person) are reviewed with the label shown, as before. |
+| 9 December 2026 | Scopus query corrected: the terms `"co-evolution*"` and `"meta-heuristic*"` returned nothing in Scopus and were rewritten without the wildcard. The corrected query returned 579 records (543 before). The 36 further records were added to the record list: 31 were already in it from other sources, 5 were new. Record list now 798 records; no existing key or label changed. The 5 new records were screened by the AI assistant (all excluded, E1), and 3 records that gained an abstract from the Scopus export were read again (labels unchanged). The validation sample was drawn on 8 December from the 786 records then in its frame; the 5 new records were outside that frame; since 10 December they are in the frame of the second sample. |

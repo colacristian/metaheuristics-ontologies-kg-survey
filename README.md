@@ -20,11 +20,15 @@ Read this before using anything here.
 | `search_queries.txt` | Complete. |
 | `review_protocol.md`, `taxonomy_codebook.md`, `ai_assisted_workflow.md` | Written. Passages marked "To complete by the authors" are open. |
 | `scripts/`, `classification_rules.py`, `analysis.py` | Working code, with a self-test (`tests/test_pipeline.py`). The search was run on 8 December 2026. |
-| `corpus/search_log.json`, `corpus/flow_counts.txt` | The search of 8 December 2026: 1,424 records identified, 631 duplicates removed, 793 unique records. |
-| `ai_screening.csv`, `ai_screening_task.md` | The AI-assisted screening and coding of all 793 records on 8 December 2026 (label and one-line reason per record), and the task text it followed. |
-| `included_studies.csv`, `excluded_studies.csv` | The 793 records: 574 included, 219 excluded. **All decisions but five are AI labels that no person has confirmed yet.** The authors overruled the AI label on five records: one exclusion (a paper under a publisher's notice of violation) and four inclusions (`screened_by` and `notes` say who and why). |
-| `validation/` | The blind coding sheets for two coders (160 records, drawn on 8 December 2026). Not coded yet. |
-| `validation_results.csv` | **Empty** (header only). It is filled when two people have coded the validation sample. |
+| `corpus/search_log.json`, `corpus/flow_counts.txt` | The search of 8 December 2026 (1,424 records identified, 631 duplicates removed, 793 unique records) and the corrected Scopus query of 9 December 2026, which added 36 records, 31 of them duplicates: 1,460 identified, 662 duplicates removed, 798 unique records. See `search_queries.txt`, "Correction of the Scopus query". |
+| `ai_screening.csv`, `ai_screening_task.md` | The AI-assisted screening and coding of the 793 records on 8 December 2026 and of the 5 records added on 9 December 2026 (label and one-line reason per record), and the task text it followed. |
+| `included_studies.csv`, `excluded_studies.csv` | The 798 records: 572 included, 226 excluded, after the 28 decisions of the validation were applied on 15 December 2026 (`validation/applied_labels.csv`, `scripts/apply_labels.py`); 33 decisions are those of the authors and 765 are AI labels. The 765 AI labels have not been confirmed one by one; the validation measures how reliable they are. Before the validation the authors had overruled the AI label on five records: one exclusion (a paper under a publisher's notice of violation) and four inclusions (`screened_by` and `notes` say who and why). |
+| `validation/` | The blind coding sheets for two coders: the second sample, 160 records drawn on 10 December 2026 from the 631 records outside the first sample. Coded blind by two of the authors between 10 and 14 December 2026 and adjudicated on 15 December; `coded_labels.csv` holds, for every sampled record, the label under test, the two coders' labels and the reference. The sheets with abstracts and the tool's log are kept by the authors and not redistributed. |
+| `validation_first_sample_2026-12-08/` | The first sample (160 records, drawn on 8 December 2026). It was used on 10 December 2026 for a run-through of the validation tool in which the labels were shown, so it can no longer be coded blind. No result from it is reported. |
+| `validation_results.csv` | Agreement between the two coders and accuracy of the AI labels against the adjudicated reference, written by `python3 analysis.py validate` on 15 December 2026: inclusion kappa 0.69, label kappa 0.63, label accuracy 0.86 (95% interval 0.81 to 0.91). |
+| `validation/confusion_matrix.csv` | Labels under test against the adjudicated reference, as counts in the sample (written by `python3 analysis.py validate`). |
+| `validation_targeted_2026-12-15/` | A targeted check prepared on 15 December 2026, **not yet coded**: the 63 included records under role R2, in maintenance, in graph search and similarity, or without an abstract, that no person has coded yet. `targeted_key.csv` says why each record is in the batch. Not a random sample. |
+| `ai_recheck/` | A second and third AI reading of the first validation sample (8 December 2026). A stability check of the AI labels; **not** the human validation. |
 | `figures/` | Tables and figures computed from the AI labels. |
 
 Three further points.
@@ -58,6 +62,7 @@ excluded_studies.csv       records counted as excluded, with reason
 validation_results.csv     agreement between coders; precision, recall, F1 of the labels
 classification_rules.py    keyword rules: proposed decision, category, algorithm families
 analysis.py                counts, validation sample, agreement statistics, figures
+ai_recheck/                two further AI readings of the validation sample, and their agreement
 figures/                   tables behind the figures (CSV) and the figures (PNG, PDF)
 scripts/
   build_corpus.py          search in OpenAlex, Semantic Scholar, DBLP, Europe PMC; merge; full texts
@@ -83,8 +88,12 @@ python3 tests/test_pipeline.py                 # 0. check that the code works he
 
 python3 scripts/build_corpus.py --search-only --sources openalex,europepmc --add scopus.csv wos.txt
                                                # 1. record list   -> corpus/   (done on 8 December 2026)
+python3 scripts/add_export.py scopus_2026-12-09_corrected.csv --label scopus
+                                               # 1b. records of the corrected Scopus query, added without
+                                               #     changing existing keys (done on 9 December 2026)
 python3 classification_rules.py                # 2. rule proposals and AI labels (ai_screening.csv) -> the two study files
-python3 analysis.py sample --n 160             # 3. validation sample -> validation/   (done on 8 December 2026)
+python3 analysis.py sample --n 160 --seed 20261210 --exclude validation_first_sample_2026-12-08/sample_key.csv
+                                               # 3. validation sample -> validation/   (second sample, 10 December 2026)
                                                # 4. two people code validation/coder_A.csv and coder_B.csv
 python3 analysis.py validate                   # 5. agreement, disagreements to adjudicate, accuracy
                                                # 6. a person fills the final_* columns of the two study files

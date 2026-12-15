@@ -119,9 +119,30 @@
       "status": "ok",
       "records_returned": 398,
       "records_kept": 398
+    },
+    {
+      "source": "scopus_2026-12-09_corrected.csv (records not counted before)",
+      "file": "scopus_2026-12-09_corrected.csv",
+      "status": "ok",
+      "date": "2026-12-09",
+      "label": "scopus",
+      "records_in_file": 579,
+      "already_counted": 543,
+      "records_returned": 36,
+      "records_kept": 36,
+      "new_to_the_list": 5,
+      "empty_fields_filled": [
+        "W2958886741: abstract",
+        "W2979020167: abstract",
+        "W97762145: abstract",
+        "record_0779: doi",
+        "record_0770: doi",
+        "record_0768: doi"
+      ],
+      "note": "Corrected Scopus query: the terms \"co-evolution*\" and \"meta-heuristic*\" returned nothing in Scopus on 8 December and were rewritten without the wildcard"
     }
   ],
-  "identified": 1424,
-  "duplicates_removed": 631,
-  "unique": 793
+  "identified": 1460,
+  "duplicates_removed": 662,
+  "unique": 798
 }

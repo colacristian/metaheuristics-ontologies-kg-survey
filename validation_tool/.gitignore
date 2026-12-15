@@ -1,0 +1,4 @@
+# abstracts, labels, answers and secrets stay out of the public repository
+data/
+.env
+__pycache__/

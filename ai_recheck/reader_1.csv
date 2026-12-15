@@ -1,0 +1,161 @@
+key,include,exclusion_reason,category,primary_role,notes
+W2972342913,yes,,graph search and similarity,R1,unsure: no abstract; nature-inspired optimization of SPARQL query plans
+W4410296376,yes,,matching and alignment,R1,Genetic programming builds similarity features for ontology matching
+10.1007_978-981-19-2211-4_23,yes,,matching and alignment,R1,ACO performs ontology matching inside a question-classification pipeline
+W1982327225,yes,,matching and alignment,R1,Memetic ontology alignment system with fuzzy parameter tuning
+W7242563954,no,E1,,,unsure: no abstract; evolutionary ontology as a philosophical doctrine
+W1547784239,no,E1,,,"unsure: no abstract; 'evolutionary' likely means evolving agent, not EA"
+W2893620567,yes,,for or about metaheuristics,R3,"Domain ontology defines chromosome, fitness and operators of fleet EA"
+W1899228878,no,E1,,,"Co-evolution of communities and ontologies; knowledge management, no algorithm"
+W3036433622,yes,,matching and alignment,R1,Improved NSGA-II with local search for ontology matching
+W102888982,yes,,structures as individuals,R2,Crossover and mutation operate directly on semantic networks
+W2026380449,yes,,coupled applications,R3,unsure: tabu search composes semantic web services; ontology only implied
+W4200466119,yes,,matching and alignment,R1,Multi-objective EA matches two biomedical ontologies
+10.1016_j.asoc.2017.01.007,yes,,coupled applications,R3,GA plans web service composition over reduced ontologies
+W4213423590,yes,,learning and enrichment,R1,unsure: no abstract; simulated annealing learns description logic concepts
+W3043416348,yes,,coupled applications,R3,unsure: ontology structures the system; grey wolf predicts drug properties
+10.1109_TEVC.2026.3708973,yes,,learning and enrichment,R1,"unsure: GA evolves KG embedding parameters, not graph structures"
+W989738720,no,E1,,,"unsure: no abstract; philosophy journal, evolutionary ontology as philosophy"
+10.3934_mbe.2021247,yes,,matching and alignment,R1,Compact EA solves ternary compound ontology matching
+W3107451373,yes,,coupled applications,R3,PSO clusters documents; ontology enriches term representation
+W2921421327,yes,,matching and alignment,R1,Compact evolutionary tabu search matches sensor ontologies
+10.1109_RUSAUTOCON.2019.8867663,yes,,matching and alignment,R1,unsure: firefly algorithm finds equivalence/hierarchy similarity between ontological elements
+10.1002_adma.202413523,no,E2,,,LLM multi-agent system over knowledge graph; swarm only a metaphor
+W7204143522,no,E1,,,"Co-evolution of student skills; educational study, no algorithm"
+W2128879477,yes,,maintenance,R1,Cultural algorithm selects defining attributes to speed semantic-network subsumption
+10.1109_ICUS58632.2023.10318488,no,E3,,,unsure: PSO tunes NER model; knowledge graph only as motivation
+W2286963611,no,E1,,,Evolutionary ontology as philosophical concept of literacy
+10.1016_j.infsof.2023.107225,no,E3,,,unsure: ontologies serve combinatorial testing; GA arm separate from ontology
+10.1109_ETFA.2011.6059033,no,E2,,,Ontology of disruption knowledge on immune concepts; nothing searched
+10.14569_IJACSA.2025.0161110,yes,,coupled applications,R3,unsure: ACO plans dissemination routes; TCM knowledge graph supplies data
+W2048143242,yes,,coupled applications,R3,unsure: no abstract; evolution strategy guides semantic web crawling
+W3136017982,yes,,matching and alignment,R1,SA-PSO optimizes matcher weights and threshold (meta-matching)
+10.1145_1774674.1774703,no,E2,,,Biologically principled robot design with ontology; no search algorithm
+10.1007_s00191-011-0218-4,no,E1,,,"Economics paper; swarms of imitators, evolutionary economics, no algorithm"
+W3004379172,yes,,matching and alignment,R1,Cuckoo search assesses semantic similarity between ontologies for integration
+10.1504_IJCBDD.2023.133849,no,E3,,,Cuckoo/harmony search triclusters gene expression data; no ontology
+10.1109_CEC.2013.6557658,no,E3,,,ACO resource discovery in p2p networks; no semantic structure
+10.1007_978-3-642-05258-3_3,yes,,coupled applications,R3,unsure: ACO embeds corporate semantic web graph into storage graph
+10.1007_s10064-025-04536-0,yes,,coupled applications,R3,Grey wolf optimizes case weights; knowledge graph supplies attribute similarity
+record_0745,yes,,coupled applications,R3,Ant colony semantic analysis of text using a semantico-lexical network
+W4249724477,no,E1,,,Evolutionary ontology as philosophical concept of nature and culture
+10.13052_jwe1540-9589.2012,yes,,coupled applications,R3,Firefly feature selection in ontology-supported information retrieval
+record_0623,yes,,coupled applications,R3,GA selects ontology-derived features for web page classification
+W2971723592,yes,,coupled applications,R3,unsure: semantic web plus metaheuristics recommend learning objects; details missing
+W2904353326,yes,,graph search and similarity,R1,EA learns SPARQL graph patterns from DBpedia endpoint
+W4378469894,yes,,matching and alignment,R1,Niching multi-objective PSO for sensor ontology meta-matching
+W4381052028,yes,,for or about metaheuristics,R4,unsure: proposes ontology describing swarm intelligence models; no search run
+W2640123631,yes,,coupled applications,R3,Ant colony builds learning paths over ontology of educational resources
+10.1007_978-3-642-40285-2_18,no,E2,,,unsure: abstract names no metaheuristic for property matching
+W2139099761,yes,,coupled applications,R3,Ant and bird inspired clustering of semantic web services
+W2161120722,yes,,for or about metaheuristics,R4,unsure: ontology describing artificial immune system models and algorithms
+W7160945635,yes,,matching and alignment,R1,Tree-based PSO builds similarity features for biomedical KG alignment
+W3085129383,yes,,graph search and similarity,R1,ACO finds paths between entity nodes in knowledge graph
+10.1016_j.asoc.2018.08.003,yes,,matching and alignment,R1,Interactive compact hybrid EA for ontology matching
+10.1109_ITSIM.2010.5561625,no,E2,,,Hybrid library of ontology mapping algorithms; no metaheuristic named
+W4210913894,yes,,matching and alignment,R1,Competitive binary PSO matches sensor ontologies
+10.1007_s11761-023-00380-w,no,E3,,,unsure: GA service composition; no ontology or semantic structure mentioned
+10.1007_978-981-13-3462-7,no,E3,,,unsure: book overview; ant routing and ontology topics listed separately
+W2220704120,no,E1,,,"Co-evolution means temporal change of graphs; embedding model, no metaheuristic"
+W7240364559,yes,,graph search and similarity,R1,ACO reorders SPARQL triple patterns (query plan)
+record_0692,yes,,coupled applications,R3,GA selects ontology-based features for information retrieval
+W4285387669,yes,,matching and alignment,R1,Multi-objective PSO for sensor ontology meta-matching
+10.1007_978-3-030-16670-0_18,yes,,learning and enrichment,R1,Grammatical evolution mines OWL disjointness axioms from RDF data
+10.15587_1729-4061.2023.295091,no,E2,,,Ontology construction for e-textbooks; no metaheuristic search
+W2043006843,yes,,matching and alignment,R1,Discrete cuckoo search for ontology alignment meta-matching
+W2054226647,yes,,coupled applications,R3,GA classifier labels video segments in ontology-supported video model
+record_0787,yes,,coupled applications,R3,"HVAC control combining multiagent system, dynamic ontology and ACO"
+W3160473003,yes,,matching and alignment,R1,Compact multi-objective EA for ternary compound ontology matching
+10.1109_MIOT.2025.3609047,yes,,matching and alignment,R1,GP generator and GA discriminator build similarity measures for matching
+10.2478_ebce-2019-0005,no,E1,,,Evolutionary ontology as philosophical theory; ethics article
+W2912532874,yes,,graph search and similarity,R1,"unsure: proceedings volume, no abstract; nature-inspired reasoning over semantic web"
+W2785340705,yes,,coupled applications,R3,unsure: survey of nature-inspired algorithms across semantic web tasks
+W2526519537,yes,,for or about metaheuristics,R4,OWL ontology describing multiobjective evolutionary algorithms
+W2156402428,yes,,coupled applications,R3,unsure: evolutionary method only in title; ontology-based user modelling
+W2741085458,yes,,matching and alignment,R1,Multi-objective PSO with local search for ontology alignment
+W2222392151,yes,,coupled applications,R3,GA produces product recommendations using domain ontology relational data
+10.1109_APCASE.2015.32,yes,,matching and alignment,R1,ACO selects best alignments for multiple ontology combination
+10.1007_978-3-031-43940-7_13,yes,,matching and alignment,R1,Tabu search over semantic similarity integrates ontologies
+W7163534847,yes,,matching and alignment,R1,Genetic algorithm with semantic search matches biomedical ontologies
+W1564792195,no,E1,,,"Evolutionary ontology means community-driven ontology change, no algorithm"
+10.1016_j.autcon.2017.08.033,yes,,coupled applications,R3,unsure: ANN-GA generates building control rules held in ontology knowledge base
+W4406117464,yes,,coupled applications,R3,Differential evolution tunes diabetes diagnosis model using semantic ontology knowledge
+W2105171467,yes,,maintenance,R1,Cultural algorithms re-engineer semantic networks for subsumption efficiency
+W2267929929,yes,,structures as individuals,R2,Mutation operator defined directly on ontologies as individuals
+W2965063945,yes,,matching and alignment,R1,Hybrid compact differential evolution matches biomedical ontologies
+W2889349859,yes,,matching and alignment,R1,unsure: no abstract; title says metaheuristics for ontology meta-matching
+10.1017_pds.2023.24,no,E2,,,Semantic network for bio-inspired design; nothing searched or optimized
+W2807148047,yes,,coupled applications,R3,GA optimises ANN weights; WordNet ontology supplies concept vectors
+10.1145_3350546.3352502,yes,,learning and enrichment,R1,Grammatical evolution discovers OWL class disjointness axioms
+10.1109_ICAIS.2009.13,yes,,coupled applications,R3,ACO optimization in ontology-structured multiagent plant control
+W4402490261,no,E2,,,Bio-inspired design with knowledge graph and diffusion model; no metaheuristic
+W2142825156,yes,,structures as individuals,R2,Genetic algorithm evolves ontologies with a repair operator
+W2145546232,yes,,matching and alignment,R1,Discrete PSO computes alignment of two ontologies
+W2397227709,yes,,coupled applications,R3,"Ontologies, agents, tabu search and GA for TV content delivery"
+W4241432668,yes,,graph search and similarity,R1,TLBO optimizes queries over distributed RDF data
+W2316682736,yes,,coupled applications,R3,unsure: no abstract; fuzzy PSO for semantic web service discovery
+W4225165497,yes,,coupled applications,R3,Overview of evolutionary optimization for semantic web service composition
+10.1145_2925995.2926023,no,E2,,,Agent-based semantic IoT with ontologies; no metaheuristic
+W2290683867,yes,,matching and alignment,R1,NSGA-II optimizes ontology alignments
+10.4018_jiit.2011070105,yes,,coupled applications,R3,PSO document clustering using ontology-based annotation
+10.1109_CONFLUENCE.2016.7508038,yes,,learning and enrichment,R1,unsure: GA classifies knowledge objects into ontology-systemized knowledge base
+W3212095079,yes,,graph search and similarity,R1,Hybrid genetic algorithm optimizes RDF query paths
+W4402433589,yes,,coupled applications,R3,unsure: SA and GA tune CNN parameters; knowledge graphs are classified data
+W2902000179,yes,,matching and alignment,R1,Compact evolutionary algorithm matches geo-spatial ontologies
+W2972245665,yes,,graph search and similarity,R1,Modified grey wolf optimization for RDF query optimization
+10.1109_ACCESS.2021.3072222,no,E3,,,unsure: GA and ACO learning paths; no ontology or knowledge graph stated
+10.1117_12.747590,no,E2,,,unsure: neural network concept extraction; 'bionic optimization' unspecified
+10.1109_CIMSim.2012.56,no,E2,,,"unsure: railway maintenance scheduling review; no metaheuristic named, no ontology"
+W3046815414,yes,,matching and alignment,R1,unsure: no abstract; compact MOEA/D for ontology meta-matching
+W3034124034,yes,,learning and enrichment,R1,unsure: no abstract; hill climbing local search learns DL concepts
+10.1109_ICAC64487.2024.10851065,no,E2,,,Swarm of LLM agents with knowledge graphs; no metaheuristic search
+record_0601,yes,,coupled applications,R3,PSO clusters documents annotated with an ontology
+W2023574714,yes,,matching and alignment,R1,NSGA-II applied to ontology alignment
+record_0751,yes,,matching and alignment,R1,unsure: GA optimises junction trees for uncertain reasoning in ontology mapping
+10.3103_S0147688210060109,no,E2,,,unsure: conference survey; no metaheuristic or ontology named
+10.1016_j.micpro.2021.104335,yes,,learning and enrichment,R1,Genetic programming predicts links that grow the knowledge graph
+record_0776,yes,,learning and enrichment,R1,Self-adaptive GA mines rules with fuzzy rough ontology
+W4224264551,yes,,matching and alignment,R1,Interactive compact genetic algorithm for ontology matching
+W7138225406,yes,,coupled applications,R3,NSGA-II production scheduling with knowledge graphs supplying knowledge
+W1565236115,yes,,coupled applications,R3,unsure: no abstract; evolutionary recommendation with ontologies assumed
+W3123135533,no,E1,,,"unsure: no abstract; co-evolution of blockchain and ontologies, not algorithmic"
+10.17408_RIREAGG091011122023,no,E1,,,Economics/ethics essay; evolutionary ontology in philosophical sense
+record_0567,yes,,maintenance,R1,"GA optimizes existing ontology graph, removing cycles and contradictions"
+10.1145_1967486.1967497,yes,,coupled applications,R3,unsure: bee colony selects service composition using semantic links; ontology implied
+10.1016_j.socnet.2009.04.005,no,E1,,,"Coevolution of social and socio-semantic networks; descriptive, no algorithm"
+10.1142_S0218488519500090,yes,,coupled applications,R3,PSO-grey wolf hybrid clusters text; WordNet ontology supplies synonyms
+W2115175322,yes,,coupled applications,R3,GA optimizes image annotation; ontologies supply domain concepts
+record_0490,no,E3,,,Multi-agent evolutionary solution of 8 queens; no semantic structure
+10.1016_j.engappai.2016.10.003,no,E2,,,Ontology repository for bio-inspired design; nothing optimized
+record_0779,no,E1,,,Evolution means knowledge change over time; manual adaptation operators
+10.1109_IWCMC48107.2020.9148406,yes,,maintenance,R1,unsure: PSO optimizes weights of an expert-built medical knowledge graph
+W2408228106,yes,,matching and alignment,R1,Hybrid genetic algorithm with local optimization for ontology alignment
+W1597986951,yes,,structures as individuals,R2,Genetic operators act on ontologies used as individuals
+W4313566426,yes,,matching and alignment,R1,Adaptive EA optimizes aggregation weights for ontology meta-matching
+10.1109_WAINA.2014.27,yes,,coupled applications,R3,ACO with ontology and Bayesian network for POI touring content
+W2112484038,yes,,matching and alignment,R1,GA with hill climbing optimizes similarity aggregation weights
+W2765118528,yes,,matching and alignment,R1,Compact EA optimizes matcher weights for ontology meta-matching
+10.3966_160792642020012101002,yes,,matching and alignment,R1,Compact evolutionary algorithm for ontology matching in vector space
+W308192363,yes,,matching and alignment,R1,PSO tunes configuration parameters of an ontology matching system
+10.1109_BDAI62182.2024.10692515,no,E2,,,Transformer time-series prediction; no metaheuristic and no ontology
+10.1007_978-3-662-43645-5_4,no,E1,,,Art robot; ontology and co-evolution in philosophical sense
+10.1007_978-3-319-57261-1_30,no,E2,,,"unsure: ontology alignment weights optimized, but no metaheuristic named"
+10.1016_j.jbi.2004.08.002,yes,,learning and enrichment,R1,unsure: GA learns verb patterns over ontology classes to classify terms
+W55624753,yes,,matching and alignment,R1,Genetic algorithm computes optimal ontology alignment function
+W2413264336,yes,,for or about metaheuristics,R3,Ontologies guide mutation in EA evolving decision trees; studied directly
+10.1109_NGCT.2015.7375271,no,E3,,,GA web service selection by QoS; no ontology mentioned
+10.4067_S0716-97602007000500011,no,E2,,,Conceptual paper on cognition and programming abstractions; no algorithm
+W7215053013,yes,,coupled applications,R3,PSO and bee colony annotate search results using ontology labels
+W2095568442,yes,,structures as individuals,R2,Population individuals are semantic networks varied by crossover and mutation
+10.1016_j.jbi.2008.05.008,yes,,maintenance,R1,Genetic algorithm evolves sub-ontologies in cache to optimize structure
+W7223564668,no,E2,,,unsure: ontology for swarm robot coordination; no optimization algorithm described
+10.1007_s40747-023-01121-4,yes,,coupled applications,R3,PSO weights hyperlink priority; domain ontology represents crawl topic
+10.1117_12.3101886,yes,,coupled applications,R3,unsure: GA tunes fuzzy clustering for lexical semantic network analysis
+10.31449_inf.v48i10.5790,yes,,coupled applications,R3,unsure: GA plans routes; knowledge graph used in separate recommendation step
+W4309907087,no,E2,,,unsure: catalogue of swarm robot actions toward ontologies; no search algorithm
+W3210209995,yes,,for or about metaheuristics,R4,unsure: no abstract; ontology entry describing evolution strategies
+W4391139211,yes,,coupled applications,R3,PSO solves content delivery set covering; ontology models students
+record_0780,no,E1,,,Philosophy of human social ontology and biological evolution
+10.7717_peerj-cs.3428,yes,,coupled applications,R3,ACO clothing recommendation using semantic descriptions; OWL in title
+W7117453847,yes,,for or about metaheuristics,R3,Ontologies and rules enforced inside extended NSGA-II for meal planning
+10.1007_11893011_140,no,E3,,,Evolutionary tuning of neural networks for documents; no ontology

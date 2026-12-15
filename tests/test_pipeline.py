@@ -139,7 +139,8 @@ def main():
     mech = {r["mechanism"]: int(r["all"]) for r in read(os.path.join(folder, "figures", "mechanisms_role_R3.csv"))}
     assert mech["d fitness shaping"] == 79, mech
     roles = {r["primary_role"]: int(r["studies"]) for r in read(os.path.join(folder, "figures", "studies_by_role.csv"))}
-    assert roles["R3"] == 80 and roles["R1"] == 125, roles
+    assert roles["R3"] == 79 and roles["R1"] == 125, roles           # the person's record names no mechanism
+    assert roles["background use (coupled application, no mechanism named)"] == 1, roles
     truth[flipped] = "excluded"
 
     # validation sample

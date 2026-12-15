@@ -138,7 +138,7 @@ W4309907087,include,,for or about metaheuristics,R4,,,no,"Catalogue toward swarm
 W4243981678,exclude,E3,,,,,yes,GP feature construction on LiveJournal social network; no ontology/KG
 W3025277690,include,,coupled applications,R3,,other,no,Gene-expression style search with mutation adapted by ontology for decision support
 W1520282827,include,,coupled applications,R3,,"text, retrieval and web mining",no,Title only; evolution strategy for focused crawling on semantic web
-W2958886741,include,,matching and alignment,R1,,,yes,Local search metaheuristics for ontology alignment; title only
+W2958886741,include,,matching and alignment,R1,,,yes,Local search metaheuristics compared for ontology alignment; tabu search best
 W4378469894,include,,matching and alignment,R1,,,yes,Niching multi-objective PSO for sensor ontology meta-matching
 W2009990058,include,,matching and alignment,R1,,,no,"ACO ontology matching; IEEE plagiarism violation notice, not literally 'retracted'"
 W3161199207,include,,coupled applications,R3,,"text, retrieval and web mining",yes,PSO-based web entity retrieval using modelled metallurgy ontology
@@ -377,7 +377,7 @@ W1978210895,exclude,E1,,,,,yes,Evolutionary ontology as philosophical theory in 
 W2014173165,exclude,E1,,,,,yes,Smajs' philosophical evolutionary ontology applied to physical activity
 W2040218815,exclude,E1,,,,,yes,Book review of philosophical evolutionary ontology of culture
 W2334163816,exclude,E1,,,,,yes,Philosophical ontology of nature and culture
-W2979020167,exclude,E1,,,,,yes,"No abstract; title: ontology and data co-evolution, no search algorithm"
+W2979020167,exclude,E1,,,,,yes,Ontology and instance data change together; no search algorithm
 W2914425736,exclude,E1,,,,,yes,Institutional economics; ontology in philosophical sense
 W3143057191,include,,matching and alignment,R1,,,yes,Compact EA with local search matches biomedical ontologies
 W3135358106,include,,matching and alignment,R1,,,yes,EA with adaptive selection for ontology meta-matching weights
@@ -394,7 +394,7 @@ W1564792195,exclude,E2,,,,,yes,Community-driven ontology change over time; no se
 W1899228878,exclude,E1,,,,,yes,Co-evolution of communities and ontologies via knowledge life-cycle
 W2286963611,exclude,E1,,,,,yes,Philosophical evolutionary ontology as basis of literacy concept
 W2156314911,exclude,E1,,,,,yes,Co-evolution of communities and ontologies; no search algorithm
-W97762145,exclude,E1,,,,,yes,No abstract; title: ontology and terminology database co-evolution
+W97762145,exclude,E1,,,,,yes,Ontology and terminology base built together; no search algorithm
 W1565236115,exclude,E2,,,,,no,No abstract; evolutionary likely means development of approaches
 W4233138699,exclude,E5,,,,,yes,Another version of record W2079858755 (same title and authors)
 W47667586,exclude,E2,,,,,yes,Self-evolutionary means user-driven ontology development; no metaheuristic
@@ -792,3 +792,8 @@ record_0790,exclude,E1,,,,,yes,Biological evolution of information-processing ar
 10.1109_ACCESS.2020.2977763,include,,matching and alignment,R1,,,yes,Compact brain storm optimization optimizes ontology alignment
 10.1109_TETCI.2018.2883109,include,,matching and alignment,R1,,,yes,Interactive compact memetic algorithm for semiautomatic ontology matching
 10.1109_ACCESS.2024.3446876,exclude,E2,,,,,no,"Review of swarm orchestration of IoT devices; swarm means devices, not optimization"
+10.1007_978-3-642-33690-4_7,exclude,E1,,,,,yes,"Human-agent teamwork framework; co-evolution of tasks and artifacts, no search"
+record_0795,exclude,E1,,,,,yes,"Enactive database interface; user-environment co-evolution, no search algorithm"
+10.1109_MESOCA.2016.8,exclude,E1,,,,,yes,"IoT service change notification; service co-evolution, no search algorithm"
+10.1007_978-981-15-1304-6_22,exclude,E1,,,,,yes,"Socio-technical cyber-security framework; cultural co-evolution, no search algorithm"
+10.1007_s10516-007-9013-0,exclude,E1,,,,,yes,Philosophical ontology of levels; evolution and co-evolution non-computational

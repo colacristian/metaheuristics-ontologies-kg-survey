@@ -233,13 +233,19 @@ def cmd_counts(args):
     cr.write_csv(os.path.join(FIG, "families_by_category.csv"), ["family"] + cr.CATEGORIES + ["all"], fam_rows)
 
     # ---- roles: a person's assignment first, then the AI label; the rules do not assign roles
-    roles = {r: [0, 0] for r in cr.ROLES}
+    # A coupled application whose abstract names no mechanism by which the structure enters the
+    # search has no role: it is counted as "background use" (codebook, section 4).
+    background = "background use (coupled application, no mechanism named)"
+    roles = {r: [0, 0] for r in cr.ROLES + [background]}
     without = 0
     for row in included:
         by_person = (row.get("final_role") or "").strip().upper()
-        role = by_person if by_person in roles else (row.get("ai_role") or "").strip().upper()
+        role = by_person if by_person in cr.ROLES else (row.get("ai_role") or "").strip().upper()
+        if role == "R3" and effective(row)[1] == "coupled applications" and \
+                not re.search(r"\b[abcd]\b", first(row, "mechanism", "ai_mechanism").lower()):
+            role = background
         if role in roles:
-            roles[role][0 if by_person in roles else 1] += 1
+            roles[role][0 if by_person in cr.ROLES else 1] += 1
         else:
             without += 1
     role_rows = [{"primary_role": r, "studies": h + a, "assigned_by_a_person": h, "ai_label_only": a}
@@ -384,6 +390,40 @@ def cmd_describe(args):
     cr.write_csv(os.path.join(FIG, "authors_by_category.csv"),
                  ["category", "author_name", "studies", "studies_in_category", "share_percent"], author_rows)
 
+    # Authors by Scopus author identifier, where the authors' own Scopus export is present. The export
+    # is not redistributed, so this table can only be rebuilt by someone who has it.
+    exports = sorted(name for name in os.listdir(ROOT) if name.lower().startswith("scopus") and name.endswith(".csv"))
+    if exports:
+        def title_key(text):
+            return re.sub(r"[^a-z0-9]", "", (text or "").lower())[:70]
+        by_doi, by_title = {}, {}
+        for name in exports:
+            for rec in cr.read_csv(os.path.join(ROOT, name)):
+                if rec.get("DOI"):
+                    by_doi.setdefault(rec["DOI"].lower(), rec)
+                by_title.setdefault(title_key(rec.get("Title")), rec)
+        id_rows = []
+        for category in cats:
+            rows = [row for row in included if effective(row)[1] == category]
+            matched = [by_doi.get((row.get("doi") or "").lower()) or by_title.get(title_key(row.get("title"))) for row in rows]
+            matched = [m for m in matched if m]
+            counts, names = {}, {}
+            for rec in matched:
+                ids = [x.strip() for x in (rec.get("Author(s) ID") or "").split(";") if x.strip()]
+                full_names = [x.strip() for x in (rec.get("Author full names") or "").split(";") if x.strip()]
+                for position, author_id in enumerate(ids):
+                    counts[author_id] = counts.get(author_id, 0) + 1
+                    if position < len(full_names):
+                        names.setdefault(author_id, re.sub(r"\s*\(\d+\)$", "", full_names[position]))
+            for author_id, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:10]:
+                id_rows.append({"category": category, "scopus_author_id": author_id, "name": names.get(author_id, ""),
+                                "studies": n, "studies_in_category_indexed_in_scopus": len(matched),
+                                "studies_in_category": len(rows),
+                                "share_percent": "%.1f" % (100.0 * n / len(matched))})
+        cr.write_csv(os.path.join(FIG, "authors_by_scopus_id.csv"),
+                     ["category", "scopus_author_id", "name", "studies", "studies_in_category_indexed_in_scopus",
+                      "studies_in_category", "share_percent"], id_rows)
+
     available = {c: 0 for c in cats}
     cues = {label: {c: 0 for c in cats} for label, _ in ABSTRACT_CUES}
     for row in included:
@@ -441,6 +481,18 @@ def cmd_sample(args):
     if twins:
         print("%d record(s) excluded as another version of an included study (E5) are left out of the sampling frame."
               % len(twins))
+    # Records of an earlier sample can be left out, for example when that sample was shown to the coders
+    # together with its labels and can no longer be coded blind.
+    earlier = set()
+    for path in args.exclude:
+        rows = cr.read_csv(path)
+        if not rows or "key" not in rows[0]:
+            sys.exit("%s: not a sample key (no 'key' column). Nothing was changed." % path)
+        earlier.update(row["key"] for row in rows)
+    if earlier:
+        before = len(frame)
+        frame = [row for row in frame if row["key"] not in earlier]
+        print("%d record(s) of earlier sample(s) are left out of the sampling frame." % (before - len(frame)))
     strata = {}
     for row in frame:
         strata.setdefault(label_of(row) or "(category not set)", []).append(row)
@@ -477,6 +529,8 @@ def cmd_sample(args):
     info = {"date": datetime.date.today().isoformat(), "seed": args.seed, "requested": "all" if args.all else args.n,
             "minimum_per_stratum": args.minimum, "population": population, "sampled": len(chosen),
             "left_out_of_the_frame_E5": len(twins),
+            "left_out_of_the_frame_earlier_samples": len(earlier),
+            "earlier_samples": [os.path.relpath(os.path.abspath(path), ROOT) for path in args.exclude],
             "strata": {h: {"size": sizes[h], "sampled": alloc[h]} for h in sorted(sizes)},
             "labels_under_test": {basis: sum(1 for c in chosen if c["label_basis"] == basis)
                                   for basis in ("ai", "rule", "human")}}
@@ -758,12 +812,19 @@ def cmd_validate(args):
     cr.write_csv(os.path.join(VAL, "coded_labels.csv"),
                  ["key", "stratum", "label_under_test", "label_basis", "coder_A_label", "coder_B_label",
                   "coder_A_role", "coder_B_role", "reference_label", "reference_role"], public)
+    # Confusion matrix: rows are the labels under test, columns the reference labels (sample counts).
+    labels = sorted({row["label_under_test"] for row in public} | {row["reference_label"] or "no reference" for row in public})
+    matrix = {a: {b: 0 for b in labels} for a in labels}
+    for row in public:
+        matrix[row["label_under_test"]][row["reference_label"] or "no reference"] += 1
+    cr.write_csv(os.path.join(VAL, "confusion_matrix.csv"), ["label_under_test \\ reference"] + labels,
+                 [dict({"label_under_test \\ reference": a}, **matrix[a]) for a in labels if any(matrix[a].values())])
 
     for row in out:
         interval = " [%s, %s]" % (row["ci_low"], row["ci_high"]) if row["ci_low"] else ""
         print("%-36s %-34s %-22s %s%s%s" % (row["section"], row["item"][:34], row["measure"][:22], row["value"],
                                               interval, "  (n=%s)" % row["n"] if row["n"] != "" else ""))
-    print("\nWritten: validation_results.csv, validation/to_adjudicate.csv, validation/coded_labels.csv")
+    print("\nWritten: validation_results.csv, validation/to_adjudicate.csv, validation/coded_labels.csv,\n         validation/confusion_matrix.csv")
     if pending:
         print("%d label disagreement(s) wait for the third person: fill the adjudicated_* columns of" % pending)
         print("validation/to_adjudicate.csv and run this command again.")
@@ -855,6 +916,8 @@ def main():
     sample.add_argument("--all", action="store_true", help="code every record instead of a sample")
     sample.add_argument("--minimum", type=int, default=5, help="smallest number per stratum (default 5)")
     sample.add_argument("--seed", type=int, default=DEFAULT_SEED, help="random seed (default %d)" % DEFAULT_SEED)
+    sample.add_argument("--exclude", nargs="*", default=[], metavar="SAMPLE_KEY",
+                        help="sample_key.csv of earlier sample(s) whose records are left out of the frame")
     sub.add_parser("validate", help="agreement between coders and accuracy of the labels under test")
     sub.add_parser("describe", help="document types, frequent author names and cues in the abstracts")
     sub.add_parser("figures", help="draw the figures (needs matplotlib)")

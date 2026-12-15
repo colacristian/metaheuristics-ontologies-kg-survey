@@ -1,0 +1,161 @@
+key,stratum,label_under_test,label_basis,coder_A_label,coder_B_label,coder_A_role,coder_B_role,reference_label,reference_role
+W2967662995,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1145_3813822.3814160,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2110159944,coupled applications,coupled applications,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2079858755,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,matching and alignment,R1
+10.1109_ICPEGE67691.2026.11451620,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W4387365819,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+10.1016_j.robot.2014.12.001,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+W187407940,coupled applications,coupled applications,ai,excluded,coupled applications,,R3,coupled applications,R3
+10.1186_s12859-018-2314-z,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1109_WKDD.2009.234,coupled applications,coupled applications,ai,coupled applications,maintenance,R3,R1,maintenance,R1
+10.1016_j.compedu.2006.01.012,coupled applications,coupled applications,ai,excluded,coupled applications,,R3,coupled applications,R3
+10.3390_su16208867,coupled applications,coupled applications,ai,excluded,coupled applications,,R3,coupled applications,R3
+W2885767916,coupled applications,coupled applications,ai,for or about metaheuristics,for or about metaheuristics,R3,R3,for or about metaheuristics,R3
+W4409672145,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1016_j.jclepro.2026.148794,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W4220718411,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W4304814464,coupled applications,coupled applications,ai,excluded,excluded,,,excluded,
+record_0506,coupled applications,coupled applications,ai,excluded,coupled applications,,R3,excluded,
+W4402211692,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1080_10255842.2024.2399012,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2053503966,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+record_0534,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W3004329735,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1007_s00354-008-0045-9,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2155359194,coupled applications,coupled applications,ai,maintenance,matching and alignment,R1,R1,maintenance,R1
+W2968153645,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W4292062016,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1007_s10489-024-05557-0,coupled applications,coupled applications,ai,excluded,coupled applications,,R3,coupled applications,R3
+10.1109_ICMLA61862.2024.00154,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2077293447,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+record_0558,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.3233_978-1-60750-795-6-51,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W12926808,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2082881480,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1007_978-3-030-01818-4_17,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W137645046,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2972027727,coupled applications,coupled applications,ai,coupled applications,matching and alignment,R3,R1,coupled applications,R3
+W4390681944,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+10.2174_1872212112666180115162726,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2007143085,coupled applications,coupled applications,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.1109_WI-IAT.2009.316,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W1623234357,coupled applications,coupled applications,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+W4320148121,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W7133683844,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W1537420439,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1007_978-3-642-24031-7_33,coupled applications,coupled applications,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2051794303,excluded,excluded,ai,structures as individuals,excluded,R2,,excluded,
+W2296324216,excluded,excluded,ai,excluded,excluded,,,excluded,
+W7165767571,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.14445_22315381_IJETT-V68I12P223,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1142_S0219525913500136,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1016_j.futures.2019.102467,excluded,excluded,ai,excluded,excluded,,,excluded,
+W3217428260,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.3390_designs2040053,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2042177407,excluded,excluded,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1016_j.cogsys.2004.06.004,excluded,excluded,ai,excluded,coupled applications,,R3,excluded,
+10.3390_app152412918,excluded,excluded,ai,excluded,coupled applications,,R3,excluded,
+10.1109_ICCST53801.2021.00116,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2994839763,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1007_978-3-319-00029-9_1,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2592418769,excluded,excluded,ai,excluded,excluded,,,excluded,
+record_0725,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2963811614,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2903778516,excluded,excluded,ai,coupled applications,excluded,R3,,excluded,
+W3211222161,excluded,excluded,ai,excluded,excluded,,,excluded,
+record_0770,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1109_TASE.2015.2490141,excluded,excluded,ai,excluded,excluded,,,excluded,
+W7238667954,excluded,excluded,ai,excluded,coupled applications,,R3,excluded,
+10.1017_S0140525X25102768,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1109_IC3SE62002.2024.10593081,excluded,excluded,ai,excluded,matching and alignment,,R1,excluded,
+W4247967915,excluded,excluded,ai,,excluded,,,,
+record_0650,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1016_j.applthermaleng.2026.129725,excluded,excluded,ai,excluded,excluded,,,excluded,
+W4293832858,excluded,excluded,ai,excluded,coupled applications,,R3,excluded,
+record_0768,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2014173165,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1007_978-981-15-2361-8_24,excluded,excluded,ai,excluded,coupled applications,,R3,excluded,
+W7224212493,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1007_978-981-92-0378-9_19,excluded,excluded,ai,excluded,excluded,,,excluded,
+W4385568193,excluded,excluded,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+10.1016_j.aei.2024.102593,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1145_2479787.2479794,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2040218815,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1109_ACCESS.2024.3446876,excluded,excluded,ai,excluded,excluded,,,excluded,
+W3016239369,excluded,excluded,ai,excluded,matching and alignment,,R3,excluded,
+record_0774,excluded,excluded,ai,learning and enrichment,excluded,R1,,learning and enrichment,R1
+10.2478_s13374-013-0147-z,excluded,excluded,ai,excluded,excluded,,,excluded,
+W97762145,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1515_humaff-2015-0028,excluded,excluded,ai,excluded,excluded,,,excluded,
+10.1109_CyberSA.2019.8899657,excluded,excluded,ai,excluded,excluded,,,excluded,
+W2969982399,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,learning and enrichment,R3,R1,for or about metaheuristics,R3
+10.15439_2026F2986,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,for or about metaheuristics,R4,R4,for or about metaheuristics,R4
+10.4028_www.scientific.net_AMM.644-650.2076,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,for or about metaheuristics,R3,R3,for or about metaheuristics,R3
+W3120482800,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,for or about metaheuristics,R4,R3,for or about metaheuristics,R4
+W4391147226,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,for or about metaheuristics,R4,R4,for or about metaheuristics,R4
+W2604427529,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,for or about metaheuristics,R4,R4,for or about metaheuristics,R4
+W19623784,for or about metaheuristics,for or about metaheuristics,ai,for or about metaheuristics,excluded,R3,,excluded,
+10.1007_978-3-030-62327-2_43,graph search and similarity,graph search and similarity,ai,graph search and similarity,graph search and similarity,R1,R1,graph search and similarity,R1
+10.3390_math11183908,graph search and similarity,graph search and similarity,ai,graph search and similarity,graph search and similarity,R1,R1,graph search and similarity,R1
+W1593306672,graph search and similarity,graph search and similarity,ai,matching and alignment,coupled applications,R1,R3,coupled applications,R3
+W4200174712,graph search and similarity,graph search and similarity,ai,matching and alignment,graph search and similarity,R1,R1,graph search and similarity,R1
+10.1177_18724981251353206,graph search and similarity,graph search and similarity,ai,coupled applications,coupled applications,R3,R3,coupled applications,R3
+W2039281499,graph search and similarity,graph search and similarity,ai,graph search and similarity,coupled applications,R1,R3,coupled applications,R3
+10.1007_978-3-032-18628-7_19,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+W2612807090,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+W142538739,learning and enrichment,learning and enrichment,ai,learning and enrichment,matching and alignment,R1,R1,matching and alignment,R1
+record_0687,learning and enrichment,learning and enrichment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2074032863,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+W1519374761,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+10.1007_978-3-030-57855-8_2,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+10.1109_TPAMI.2022.3157321,learning and enrichment,learning and enrichment,ai,learning and enrichment,learning and enrichment,R1,R1,learning and enrichment,R1
+W2513863935,learning and enrichment,learning and enrichment,ai,excluded,learning and enrichment,,R1,learning and enrichment,R1
+W4414639895,maintenance,maintenance,ai,maintenance,learning and enrichment,R1,R1,maintenance,R1
+W2145339419,maintenance,maintenance,ai,maintenance,excluded,R1,,excluded,
+10.5829_idosi.mejsr.2014.19.8.1276,maintenance,maintenance,ai,learning and enrichment,maintenance,R1,R1,learning and enrichment,R1
+10.24425_ijet.2024.149530,maintenance,maintenance,ai,matching and alignment,learning and enrichment,R1,R1,matching and alignment,R1
+W2913928965,maintenance,maintenance,ai,matching and alignment,learning and enrichment,R1,R1,learning and enrichment,R1
+W4394910522,matching and alignment,matching and alignment,ai,matching and alignment,for or about metaheuristics,R1,R4,for or about metaheuristics,R4
+10.1109_ICoAC59537.2023.10250035,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R3,matching and alignment,R3
+W1954755638,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.1109_ACCESS.2020.2977763,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3202952991,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3167077985,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.26599_BDMA.2025.9020004,matching and alignment,matching and alignment,ai,learning and enrichment,matching and alignment,R1,R1,matching and alignment,R1
+W3118902969,matching and alignment,matching and alignment,ai,matching and alignment,for or about metaheuristics,R1,R1,for or about metaheuristics,R1
+W4401273667,matching and alignment,matching and alignment,ai,matching and alignment,coupled applications,R1,R3,matching and alignment,R1
+W4406518150,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2998268761,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3165885572,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3017191476,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3046625058,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2941763426,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.20965_jaciii.2007.p0803,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2501316194,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2010054152,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W7202344014,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3042180785,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W4213420832,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.1016_j.knosys.2024.112392,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2122448829,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2779576344,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+10.1007_978-3-319-63856-0_31,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W4224008375,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3114467166,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W4408125723,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W7155496980,matching and alignment,matching and alignment,ai,matching and alignment,coupled applications,R1,R3,matching and alignment,R1
+W2537791976,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3005272614,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W4415316759,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2973261574,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W4282023524,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2757848255,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+record_0474,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W3094988667,matching and alignment,matching and alignment,ai,excluded,matching and alignment,,R1,matching and alignment,R1
+W4399687385,matching and alignment,matching and alignment,ai,matching and alignment,matching and alignment,R1,R1,matching and alignment,R1
+W2468013040,structures as individuals,structures as individuals,ai,structures as individuals,coupled applications,R2,R3,coupled applications,R3
+W2199673936,structures as individuals,structures as individuals,ai,structures as individuals,structures as individuals,R2,R2,structures as individuals,R2
+W2316748107,structures as individuals,structures as individuals,ai,maintenance,structures as individuals,R1,R2,maintenance,R1
+W2560752743,structures as individuals,structures as individuals,ai,matching and alignment,structures as individuals,R1,R2,structures as individuals,R2
+10.1007_s00500-016-2292-x,structures as individuals,structures as individuals,ai,structures as individuals,structures as individuals,R2,R2,structures as individuals,R2

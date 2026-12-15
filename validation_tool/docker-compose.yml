@@ -1,0 +1,15 @@
+# docker compose up -d      (after: cp .env.example .env, fill it in, and copy data/bundle.json to ./data)
+services:
+  validation:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      VT_TRUST_PROXY: "1"
+    # run as your own user so that ./data stays writable and readable by you
+    user: "${VT_UID:-1000}:${VT_GID:-1000}"
+    volumes:
+      - ./data:/data
+    # reachable only from this machine; put your HTTPS reverse proxy in front of it
+    ports:
+      - "127.0.0.1:8080:8080"

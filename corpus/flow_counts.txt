@@ -3,7 +3,7 @@ Records from OpenAlex: 466 returned, 463 kept
 Records from Europe PMC: 44 returned, 20 kept
 Records from scopus.csv: 543 returned, 543 kept
 Records from wos.txt: 398 returned, 398 kept
-Records identified in total: 1424
-Duplicates removed: 631
-Unique records: 793
-Full texts: not sought in this run (--search-only)
+Added 2026-12-09 from scopus_2026-12-09_corrected.csv: 579 records in the file, 543 counted before, 36 new (31 already in the list from other sources, 5 new to the list). Corrected Scopus query: the terms "co-evolution*" and "meta-heuristic*" returned nothing in Scopus on 8 December and were rewritten without the wildcard
+Records identified in total: 1460
+Duplicates removed: 662
+Unique records: 798

@@ -1,1 +1,49 @@
 section,item,measure,value,ci_low,ci_high,n,note
+sample,records in the sample,count,160,,,,
+sample,records coded by both coders,count,159,,,,
+sample,labels under test that are AI labels,count,160,,,,
+sample,labels under test that are keyword-rule proposals,count,0,,,,
+sample,labels under test already decided by a person,count,0,,,,for these the comparison is not independent
+sample,random seed,value,20261210,,,,
+sample,date of this report,value,2026-12-15,,,,
+agreement between coders,inclusion decision,raw agreement,0.881,0.821,0.922,159,Wilson 95% interval
+agreement between coders,inclusion decision,Cohen's kappa,0.692,,,159,
+agreement between coders,"label (excluded, or category)",raw agreement,0.717,0.642,0.781,159,Wilson 95% interval
+agreement between coders,"label (excluded, or category)",Cohen's kappa,0.633,,,159,
+agreement between coders,category,raw agreement,0.759,0.671,0.830,108,Wilson 95% interval. records that both coders include
+agreement between coders,category,Cohen's kappa,0.656,,,108,
+agreement between coders,primary role,raw agreement,0.824,0.742,0.884,108,Wilson 95% interval. records that both coders include and both gave a role
+agreement between coders,primary role,Cohen's kappa,0.683,,,108,
+adjudication,records on which the coders disagree,count,47,,,,"inclusion, category or primary role"
+adjudication,label disagreements not yet adjudicated,count,0,,,,left out of the accuracy figures below until they are settled
+labels under test against reference,all labels,accuracy,0.860,0.805,0.907,159,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,all labels,estimated number of mislabelled records in the corpus,89,58,123,631,(1 - accuracy) x records in the sampled strata; interval from the accuracy interval
+labels under test against reference,inclusion decision: included,precision,0.968,0.933,0.996,116,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,inclusion decision: included,recall,0.973,0.947,1.000,115,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,inclusion decision: included,F1,0.971,0.948,0.990,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,excluded,precision,0.930,0.837,1.000,43,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,excluded,recall,0.917,0.845,0.989,44,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,excluded,F1,0.923,0.865,0.975,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,matching and alignment,precision,0.947,0.868,1.000,38,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,matching and alignment,recall,0.856,0.761,0.945,42,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,matching and alignment,F1,0.899,0.835,0.960,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,learning and enrichment,precision,0.778,0.444,1.000,9,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,learning and enrichment,recall,0.790,0.593,1.000,10,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,learning and enrichment,F1,0.784,0.555,0.941,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,maintenance,precision,0.200,0.000,0.600,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,maintenance,recall,0.151,0.000,1.000,4,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,maintenance,F1,0.172,,,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,graph search and similarity,precision,0.500,0.167,0.833,6,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,graph search and similarity,recall,1.000,1.000,1.000,3,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,graph search and similarity,F1,0.667,0.286,0.909,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,structures as individuals,precision,0.600,0.200,1.000,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,structures as individuals,recall,1.000,1.000,1.000,3,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,structures as individuals,F1,0.750,0.333,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,for or about metaheuristics,precision,0.857,0.571,1.000,7,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,for or about metaheuristics,recall,0.652,0.434,1.000,9,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,for or about metaheuristics,F1,0.741,0.515,0.933,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,coupled applications,precision,0.826,0.717,0.935,46,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,coupled applications,recall,0.896,0.829,0.960,44,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+labels under test against reference,coupled applications,F1,0.860,0.785,0.926,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+primary role,records with an agreed or adjudicated primary role,count,115,,,,
+primary role,role under test against reference role,raw agreement,0.884,0.811,0.931,112,unweighted; Wilson 95% interval

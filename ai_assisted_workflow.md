@@ -46,12 +46,21 @@ was run by the first author on his own computer on 8 December 2026; its log is
 
 ## 3. AI-assisted screening and coding of 8 December 2026
 
-All 793 records of the corpus were screened and coded by Claude (Anthropic; model
-Claude Fable 5.2) on 8 December 2026, at the request of the first author.
+The 793 records of the first record list were screened and coded by Claude
+(Anthropic; model Claude Fable 5.2) on 8 December 2026, at the request of the
+first author. On 9 December 2026 the corrected Scopus query added 5 records
+(`search_queries.txt`); the same model read them against the same task (one
+instance), and read again 3 records for which the Scopus export supplied an
+abstract that had been missing. All 5 were excluded (E1); the 3 labels did not
+change. The corpus now holds 798 records.
 
 - **Input.** For each record: title, year, venue, document type and abstract
-  (56 records have no abstract). Nothing else: no full text, no author names, no
+  (on 8 December 56 records had an empty abstract and one carried only the database's placeholder "[No abstract available]"; since 9 December, 53 and one). Nothing else: no full text, no author names, no
   earlier label.
+- **Model and access.** Claude Fable 5.2 (Anthropic), model identifier
+  `claude-fable-5-2`, used through the Claude application and not through the
+  programming interface. The application exposes no sampling settings (such as
+  temperature) and none was set.
 - **Task.** The text in `ai_screening_task.md`, written from the codebook. It
   was fixed before the records were read and was the same for every record.
 - **How it was run.** A trial batch of 16 records was coded first. The other 777
@@ -119,6 +128,10 @@ is the search, whose answer depends on the day it is run.
 | 8 December 2026 | Writing of the scripts and first version of the documents | Claude Fable 5.2 (Anthropic) | The manuscript, its Appendix A, the reviewers' reports | This repository |
 | 8 December 2026 | Screening and coding of the 793 records from title and abstract | Claude Fable 5.2 (Anthropic), six instances | `ai_screening_task.md` and the records of `corpus/records_all.csv` | `ai_screening.csv` |
 | 8 December 2026 | Revision of the manuscript to the new counts | Claude Fable 5.2 (Anthropic) | The tables in `figures/` | The manuscript |
+| 9 December 2026 | Diagnosis of the Scopus count (543 against 577 to 579), the corrected query string, `scripts/add_export.py`, and the merge of the corrected export | Claude Fable 5.2 (Anthropic) | The two Scopus exports and the counts the first author read off Scopus | `search_queries.txt`, `corpus/search_log.json` |
+| 9 December 2026 | Screening of the 5 records added by the corrected Scopus query; second reading of 3 records that gained an abstract | Claude Fable 5.2 (Anthropic), one instance | `ai_screening_task.md` and the 8 records | `ai_screening.csv` |
+| 9 December 2026 | Revision of the manuscript to the counts after the correction | Claude Fable 5.2 (Anthropic) | The tables in `figures/` | The manuscript |
+| 8 December 2026 | Re-check: the 160 records of the validation sample coded again, independently, twice | Claude Fable 5.2 (Anthropic), two instances | `ai_recheck/task.md` (the codebook) and the title, year, venue and abstract of the sampled records | `ai_recheck/` |
 
 > **To complete by the authors.** Add the rows for 3 and 4 December 2026 and for
 > any later use.

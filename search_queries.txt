@@ -5,7 +5,7 @@ This file lists every query used in the review: first the database queries
 reported in Appendix A of the manuscript, then the queries that the scripts in
 this repository send to open bibliographic sources.
 
-Last updated: 8 December 2026.
+Last updated: 9 December 2026.
 
 
 1. Queries reported in the manuscript (Appendix A)
@@ -15,11 +15,13 @@ Run by the authors in Scopus and in the Web of Science Core Collection. These
 two databases need a subscription; the scripts in this repository do not query
 them, but merge the record lists exported from them (option --add).
 
-The primary-study queries were run again on 8 December 2026, and the records of
-that day are the ones in the corpus: 543 records exported from Scopus (CSV) and
-398 from the Web of Science (tab-delimited, full record). The numbers in
-brackets below are those of the first run, on 3 December 2026 (supplementary
-query on 4 December 2026).
+The primary-study queries were run again on 8 December 2026: 543 records
+exported from Scopus (CSV) and 398 from the Web of Science (tab-delimited, full
+record). On 9 December 2026 the Scopus query was corrected and run once more
+(579 records: the 543 and 36 others); see "Correction of the Scopus query"
+below. The records in the corpus are those of 8 December plus the 36 of
+9 December. The numbers in brackets below are those of the first run, on
+3 December 2026 (supplementary query on 4 December 2026).
 
 S  = ontolog* OR "knowledge graph*" OR "semantic network*"
 
@@ -41,10 +43,50 @@ M  = "evolutionary algorithm*" OR "evolutionary comput*" OR
 
 M' = M without "coevolution*" and "co-evolution*"
 
-Primary studies, Scopus (577 records):
+Ms = M with "meta-heuristic" in place of "meta-heuristic*"
+     and with "co-evolution" OR "co-evolutionary" in place
+     of "co-evolution*" (used in Scopus from 9 December 2026)
+
+Primary studies, Scopus, as first written (577 records on 3 December 2026,
+543 records on 8 December 2026):
   ( TITLE(S) OR AUTHKEY(S) ) AND ( TITLE(M) OR AUTHKEY(M) )
   AND LANGUAGE(english) AND PUBYEAR < 2027
   AND NOT ( TITLE("gene ontology") OR AUTHKEY("gene ontology") )
+
+Primary studies, Scopus, corrected (579 records on 9 December 2026):
+  ( TITLE(S) OR AUTHKEY(S) ) AND ( TITLE(Ms) OR AUTHKEY(Ms) )
+  AND LANGUAGE(english) AND PUBYEAR < 2027
+  AND NOT ( TITLE("gene ontology") OR AUTHKEY("gene ontology") )
+
+Correction of the Scopus query (9 December 2026)
+  The query as first written returned 577 records on 3 December and 578 on
+  4 December, but 543 on 8 December, the day of the export. The cause was
+  found on 9 December. Two terms of M combine a hyphen with a wildcard,
+  "co-evolution*" and "meta-heuristic*". Scopus strips the hyphen from such a
+  term and the query on it then fails (Elsevier Support Center, "Search tips:
+  what makes a Scopus search complex?",
+  https://www.elsevier.support/scopus/answer/search-tips-what-makes-a-scopus-search-complex).
+  Checks made in Scopus on 9 December 2026 (the strings, written out in full,
+  are in scopus_queries_to_paste.txt):
+    - the query as first written: 543 records, the same 543 as on 8 December;
+    - the same query, restricted to records with "co-evolution*" in the title
+      or the author keywords: no document, although 7 records of the export
+      carry "co-evolution", "co-evolutionary" or "meta-heuristic" there
+      (retrieved through other terms);
+    - the query with only the three rewritten terms in place of M: 43 records;
+    - the corrected query: 579 records = the 543 and 36 others (the 43 less
+      the 7 already retrieved).
+  Of the 36 records, 31 were already in the corpus from the Web of Science or
+  OpenAlex, where the two terms work, and 5 were new. All 5 were excluded
+  (reason E1). They were added with scripts/add_export.py, which leaves the
+  keys of the existing records unchanged.
+  After the correction every term of M and S was checked against the Scopus
+  export of 9 December: each retrieves records there except "estimation of
+  distribution", for which the Web of Science returned no record either.
+  The counts of 3 and 4 December agree with the corrected query. No export was
+  kept from those days, so the records behind them cannot be compared.
+  The supplementary query and the sensitivity variations of 4 December 2026
+  were run with M as first written and have not been run again.
 
 Primary studies, Web of Science Core Collection (398 records):
   ( (TI=(S) OR AK=(S)) AND (TI=(M) OR AK=(M))
@@ -77,6 +119,11 @@ Europe PMC:
 
   python3 scripts/build_corpus.py --search-only --sources openalex,europepmc
           --add scopus.csv wos.txt
+
+and, on 9 December 2026, to add the records of the corrected Scopus query to
+the record list without changing the keys of the records already screened:
+
+  python3 scripts/add_export.py scopus_2026-12-09_corrected.csv --label scopus
 
 Semantic Scholar and DBLP were tried on the same day and not used. Semantic
 Scholar answered 429 (too many requests) to requests made without an API key,

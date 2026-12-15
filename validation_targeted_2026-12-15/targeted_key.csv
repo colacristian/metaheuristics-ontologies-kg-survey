@@ -1,0 +1,64 @@
+key,groups,label_decision,label_category,label_role,label_basis,abstract,doi,label_seen_in_flagged_review_by,in_discarded_first_sample,author_of_this_survey,title
+W2017985429,graph search and similarity; no abstract,include,graph search and similarity,R1,ai,no,yes,,no,no,An ant colony optimisation approach for optimising SPARQL queries by reordering triple patterns
+W2972342913,graph search and similarity; no abstract,include,graph search and similarity,R1,ai,no,no,Cristi,yes,no,SPARQL Query Optimization using Nature Inspired Algorithms
+W4220846800,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,A Fixed probability Cuckoo Search algorithm to optimize SPARQL queries
+W7240364559,graph search and similarity,include,graph search and similarity,R1,ai,yes,no,,yes,no,Reordering triple patterns of sparql queries using ant colony optimization
+W3154542608,graph search and similarity; no abstract,include,graph search and similarity,R1,ai,no,yes,,no,no,An Effective Discrete Artificial Bee Colony Based SPARQL Query Path Optimization by Reordering Triples
+W4214831607,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,Application of Harmony Search Algorithm to Optimize SPARQL Protocol and Resource Description Framework Query Language Queries in Healthcare Data
+W2173749999,no abstract,include,coupled applications,R3,ai,no,yes,,no,no,Optimizing the Semantic Web Service Composition Process Using Cuckoo Search
+W2095568442,role R2,include,structures as individuals,R2,ai,yes,yes,,yes,no,Evolution of ideas: A novel memetic algorithm based on semantic networks
+W4213285561,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,Ontology-based transformation of natural language queries into SPARQL queries by evolutionary algorithms
+W2958235523,maintenance,include,maintenance,R1,ai,yes,yes,Bogdan,no,no,Web Service Discovery Using Bio-Inspired Holistic Matching Based Linked Data Clustering Model for RDF Data
+W4241432668,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,yes,no,Teaching Learning Based Optimization in Semantic Web of Distributed RDF
+W2972245665,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,yes,no,Semantic Web Query Join Optimization Using Modified Grey Wolf Optimization Algorithm
+W1547784239,no abstract,include,coupled applications,R3,ai,no,yes,Bogdan,yes,no,Emergent Semantics in Knowledge Sifter: An Evolutionary Search Agent Based on Semantic Web Services
+W3149853908,no abstract,include,coupled applications,R3,ai,no,no,Bogdan,no,no,Design and prototypic implementation of swarm intelligence based reasoning tool for perceving semantic web
+W2316682736,no abstract,include,coupled applications,R3,ai,no,yes,,yes,no,New semantic web service discovery approach based on QoS and fuzzy particle swarm optimization
+W2899725483,no abstract,include,coupled applications,R3,ai,no,yes,,no,no,Towards Fully Automated Semantic Web Service Composition Based on Estimation of Distribution Algorithm
+W2522912723,graph search and similarity; no abstract,include,graph search and similarity,R1,ai,no,yes,Cristi,no,no,Learning to Assess Linked Data Relationships Using Genetic Programming
+W2956208490,no abstract,include,matching and alignment,R1,ai,no,yes,,no,no,Unsupervised genetic programming based linkage rule (UGPLR) Miner for entity linking in semantic web
+W3085129383,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,yes,no,An Adaptive Ant Colony optimization in Knowledge Graphs
+W3034124034,no abstract,include,learning and enrichment,R1,ai,no,yes,,yes,no,Rapid Restart Hill Climbing for Learning Description Logic Concepts
+W2135948908,maintenance,include,maintenance,R1,ai,yes,yes,,no,no,Study on Ontology Partition Based on Ant Colony Algorithm
+W4213423590,no abstract,include,learning and enrichment,R1,ai,no,yes,,yes,no,A Simulated Annealing Meta-heuristic for Concept Learning in Description Logics
+W1520282827,no abstract,include,coupled applications,R3,ai,no,yes,Bogdan,no,no,Meta-evolution Strategy to Focused Crawling on Semantic Web
+W2048143242,no abstract,include,coupled applications,R3,ai,no,yes,,yes,no,Using evolution strategy for cooperative focused crawling on semantic web
+W4315864494,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,SimBio: Adopting Particle Swarm Optimization for ontology-based biomedical term similarity assessment
+W115903692,no abstract,include,coupled applications,R3,ai,no,yes,,no,no,A Method of Semantic Web Service Automatic Composition Based on Genetic Algorithm
+W7167463855,no abstract,include,for or about metaheuristics,R3,ai,no,yes,Bogdan,no,no,Knowledge graph-enhanced evolutionary multitasking matheuristic algorithm for job shop scheduling problem with discrete operation sequence flexibility
+W2968688796,no abstract,include,coupled applications,R3,ai,no,yes,,no,no,Learning Path Model based on Revised Bloom’s Taxonomy and Domain Ontologies using Discrete Particle Swarm Optimization
+W3212095079,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,yes,no,RDF Query Path Optimization Using Hybrid Genetic Algorithms: Semantic Web vs. Data-Intensive Cloud Computing
+W7168248962,no abstract,include,coupled applications,R3,ai,no,yes,Bogdan,no,no,DE-RAG: Differential Evolution Enhanced Offline Optimization for Knowledge Graph-Based Retrieval-Augmented Generation
+W2572470967,no abstract,include,matching and alignment,R1,ai,no,yes,,no,no,Improving the efficiency of NSGA-II based ontology aligning technology
+W3046815414,no abstract,include,matching and alignment,R1,ai,no,no,,yes,no,Efficient Ontology Meta-Matching Based on Metamodel-assisted Compact MOEA/D
+W2900425129,no abstract,include,matching and alignment,R1,ai,no,yes,,no,no,A Hybrid NSGA-II for Matching Biomedical Ontology
+W3046743001,no abstract,include,matching and alignment,R1,ai,no,no,,no,no,Efficient Ontology Meta-Matching Using Alignment Prescreening Approach and Gaussian Random Field Model assisted NSGA-II
+W2267929929,role R2,include,structures as individuals,R2,ai,yes,yes,,yes,yes,Translation of the Mutation Operator from Genetic Algorithms to Evolutionary Ontologies
+W3046795145,no abstract,include,matching and alignment,R1,ai,no,no,,no,no,A Novel Ontology Matching Technology Based on NSGA-II
+W4391103551,no abstract,include,coupled applications,R3,ai,no,yes,,no,no,OntoDSO: an ontological-based dolphin swarm optimization (DSO) approach to perform energy efficient routing in Wireless Sensor Networks (WSNs)
+W3170297107,no abstract,include,coupled applications,R3,ai,no,yes,Cristi,no,no,OWLW: Ontology Focused User Centric Architecture for Web Service Recommendation Based on LSTM and Whale Optimization
+W2142825156,role R2,include,structures as individuals,R2,ai,yes,yes,,yes,yes,Applying evolutionary computation for evolving ontologies
+W2924380966,no abstract,include,learning and enrichment,R1,ai,no,yes,Cristi,no,no,Multi swarm optimization based automatic ontology for e-assessment
+W1597986951,role R2,include,structures as individuals,R2,ai,yes,yes,,yes,yes,Advanced genetic operators in the context of evolutionary ontology
+W2889349859,no abstract,include,matching and alignment,R1,ai,no,no,,yes,no,Combining Meta-heuristics and Linear Programming to Address Ontology Meta-matching Problem
+W1515482353,no abstract,include,coupled applications,R3,ai,no,no,Bogdan,no,no,Genetic Algorithm Based Personalized Ontological Model for Web Information Retrieval
+W3143481592,no abstract,include,coupled applications,R3,ai,no,no,,no,no,ENHANCING THE PERFORMANCE OF AN ONTOLOGY BASED INFORMATION RETRIEVAL SYSTEM USING A HYBRID GENETIC ALGORITHM
+W2972728868,no abstract,include,coupled applications,R3,ai,no,no,,no,no,An efficient ontology based text mining approach using FUZZY SOM and improved genetic algorithm for research project selection
+W7166837582,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,yes,Parent-Seeding Pheromone-Guided Subgraph Extraction for Clinical Question Answering Over FHIR Knowledge Graphs
+W2088297576,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,Evolutionary algorithms for reasoning in fuzzy description logics with fuzzy quantifiers
+W2105171467,maintenance,include,maintenance,R1,ai,yes,yes,,yes,no,USING CULTURAL ALGORITHMS TO RE-ENGINEER LARGE-SCALE SEMANTIC NETWORKS
+W1570052846,maintenance; no abstract,include,maintenance,R1,ai,no,yes,,no,no,Learning to re-engineer semantic networks using cultural algorithms
+W2128879477,maintenance,include,maintenance,R1,ai,yes,yes,,yes,no,Using cultural algorithms to improve performance in semantic networks
+W102888982,role R2,include,structures as individuals,R2,ai,yes,yes,,yes,no,A semantic network-based evolutionary algorithm for computational creativity
+W27497206,maintenance,include,maintenance,R1,ai,yes,no,,no,no,Using cultural algorithms to re-engineer semantic networks
+10.3390_pr9122115,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,Hazop ontology semantic similarity algorithm based on aco-grnn
+10.1007_978-3-319-57261-1_9,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,The development of genetic algorithm for semantic similarity estimation in terms of knowledge management problems
+record_0567,maintenance,include,maintenance,R1,ai,yes,no,,yes,no,Optimization of the Structure of an Information Security Textbook using Genetic Algorithm
+10.1007_978-3-319-69459-7_11,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,A particle swarm-based approach for semantic similarity computation
+10.1007_978-3-319-57261-1_8,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,The combined method of semantic similarity estimation of problem oriented knowledge on the basis of evolutionary procedures
+record_0666,graph search and similarity,include,graph search and similarity,R1,ai,yes,no,,no,no,Scalability and Robustness of Ant Search in Edge-Fog-Cloud Distributed Knowledge Graphs
+10.1109_IWCMC48107.2020.9148406,maintenance,include,maintenance,R1,ai,yes,yes,Cristi,yes,no,The Intelligent Diagnostic System for Common Diseases using the Optimized Medical Knowledge Graph
+10.1007_978-3-319-11310-4_21,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,,no,no,A proposal of the new owlANT method for determining the distance between terms in ontology
+10.1109_ICFEC65699.2025.00018,graph search and similarity,include,graph search and similarity,R1,ai,yes,yes,Cristi,no,no,Ant Colony Optimization for Data Search and Movement in the Edge-Fog-Cloud Continuum
+10.1016_j.jbi.2008.05.008,maintenance,include,maintenance,R1,ai,yes,yes,,yes,no,Dynamic sub-ontology evolution for traditional Chinese medicine web ontology
+record_0773,no abstract,include,coupled applications,R3,ai,no,no,,no,no,"An explainable, ontology-based genetic algorithm for diagnosis and outcome prediction using patient phenotypic data"

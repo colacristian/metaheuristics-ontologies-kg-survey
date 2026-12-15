@@ -1,0 +1,49 @@
+section,item,measure,value,ci_low,ci_high,n,note
+sample,records in the sample,count,160,,,,
+sample,records coded by both AI re-readers,count,160,,,,
+sample,labels under test that are AI labels,count,158,,,,
+sample,labels under test that are keyword-rule proposals,count,0,,,,
+sample,labels under test already decided by a person,count,2,,,,for these the comparison is not independent
+sample,random seed,value,20261208,,,,
+sample,date of this report,value,2026-12-08,,,,
+agreement between the two AI re-readers,inclusion decision,raw agreement,0.988,0.956,0.997,160,Wilson 95% interval
+agreement between the two AI re-readers,inclusion decision,Cohen's kappa,0.969,,,160,
+agreement between the two AI re-readers,"label (excluded, or category)",raw agreement,0.969,0.929,0.987,160,Wilson 95% interval
+agreement between the two AI re-readers,"label (excluded, or category)",Cohen's kappa,0.960,,,160,
+agreement between the two AI re-readers,category,raw agreement,0.974,0.925,0.991,114,Wilson 95% interval. records that both AI re-readers include
+agreement between the two AI re-readers,category,Cohen's kappa,0.964,,,114,
+agreement between the two AI re-readers,primary role,raw agreement,0.982,0.938,0.995,114,Wilson 95% interval. records that both AI re-readers include and both gave a role
+agreement between the two AI re-readers,primary role,Cohen's kappa,0.969,,,114,
+disagreements,records on which the two AI re-readers disagree,count,5,,,,"inclusion, category or primary role"
+disagreements,label disagreements (left out of the accuracy figures; not adjudicated),count,5,,,,
+first-pass labels against the label on which both AI re-readers agree,all labels,accuracy,0.932,0.890,0.967,155,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,all labels,estimated number of mislabelled records in the corpus,53,26,87,786,(1 - accuracy) x records in the sampled strata; interval from the accuracy interval
+first-pass labels against the label on which both AI re-readers agree,inclusion decision: included,precision,0.954,0.912,0.990,114,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,inclusion decision: included,recall,0.981,0.954,1.000,111,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,inclusion decision: included,F1,0.968,0.943,0.987,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,excluded,precision,0.951,0.878,1.000,41,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,excluded,recall,0.885,0.803,0.975,44,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,excluded,F1,0.917,0.856,0.965,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,matching and alignment,precision,0.974,0.921,1.000,38,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,matching and alignment,recall,0.969,0.910,1.000,38,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,matching and alignment,F1,0.971,0.928,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,learning and enrichment,precision,0.889,0.667,1.000,9,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,learning and enrichment,recall,0.875,0.672,1.000,9,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,learning and enrichment,F1,0.882,0.714,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,maintenance,precision,1.000,1.000,1.000,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,maintenance,recall,1.000,1.000,1.000,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,maintenance,F1,1.000,1.000,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,graph search and similarity,precision,1.000,1.000,1.000,6,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,graph search and similarity,recall,0.846,0.646,1.000,7,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,graph search and similarity,F1,0.916,0.785,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,structures as individuals,precision,1.000,1.000,1.000,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,structures as individuals,recall,1.000,1.000,1.000,5,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,structures as individuals,F1,1.000,1.000,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,for or about metaheuristics,precision,0.714,0.429,1.000,7,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,for or about metaheuristics,recall,0.824,0.556,1.000,6,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,for or about metaheuristics,F1,0.765,0.455,1.000,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,coupled applications,precision,0.909,0.818,0.977,44,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,coupled applications,recall,0.978,0.933,1.000,41,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+first-pass labels against the label on which both AI re-readers agree,coupled applications,F1,0.942,0.886,0.989,,"weighted by stratum size; stratified bootstrap 95% interval, 2000 resamples"
+primary role,records with an agreed or adjudicated primary role,count,112,,,,
+primary role,role under test against reference role,raw agreement,0.982,0.936,0.995,110,unweighted; Wilson 95% interval

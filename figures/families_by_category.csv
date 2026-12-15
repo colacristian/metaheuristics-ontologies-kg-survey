@@ -1,15 +1,15 @@
 family,matching and alignment,learning and enrichment,maintenance,graph search and similarity,structures as individuals,for or about metaheuristics,coupled applications,all
-genetic algorithm,63,7,5,4,7,0,89,175
-genetic programming / grammatical evolution,15,12,0,2,0,1,2,32
-particle swarm optimization,23,2,1,3,0,4,43,76
-ant colony optimization,1,6,2,11,0,3,52,75
+genetic algorithm,67,7,5,3,5,0,88,175
+genetic programming / grammatical evolution,16,11,0,2,0,1,2,32
+particle swarm optimization,23,2,2,2,0,4,43,76
+ant colony optimization,2,6,3,9,0,3,52,75
 memetic algorithm,12,0,0,0,2,0,3,17
 differential evolution,4,0,0,0,0,1,7,12
-firefly algorithm,6,0,0,1,0,0,4,11
-artificial bee colony,2,3,0,1,0,2,6,14
+firefly algorithm,6,0,0,0,0,0,5,11
+artificial bee colony,2,3,0,1,0,2,5,13
 simulated annealing,7,1,0,0,0,0,4,12
-tabu search,4,0,0,0,0,0,5,9
-other swarm- or nature-inspired method,7,3,5,4,0,3,17,39
-cross-cutting: multi-objective,44,1,1,1,0,5,24,76
+tabu search,6,0,0,0,0,0,4,10
+other swarm- or nature-inspired method,7,3,4,3,0,3,18,38
+cross-cutting: multi-objective,43,2,1,1,0,6,23,76
 cross-cutting: compact,54,0,0,0,0,0,2,56
-no family named in title or abstract,,,,,,,,141
+no family named in title or abstract,,,,,,,,140

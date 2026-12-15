@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "seed": 20261208,
+  "requested": 80,
+  "minimum_per_category": 3,
+  "frame": 318,
+  "strata": {
+    "for or about metaheuristics": {
+      "size": 34,
+      "sampled": 9
+    },
+    "graph search and similarity": {
+      "size": 28,
+      "sampled": 7
+    },
+    "learning and enrichment": {
+      "size": 46,
+      "sampled": 12
+    },
+    "maintenance": {
+      "size": 14,
+      "sampled": 4
+    },
+    "matching and alignment": {
+      "size": 186,
+      "sampled": 45
+    },
+    "structures as individuals": {
+      "size": 10,
+      "sampled": 3
+    }
+  }
+}

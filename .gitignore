@@ -23,3 +23,19 @@ savedrecs*.txt
 corpus/ai_screening_raw.csv
 
 _to_delete/
+
+# full texts for the full-text assessment (publishers' texts)
+fulltext/pdfs/
+fulltext/text/
+fulltext/records_*.csv
+fulltext/inbox/
+
+# sheets of the first validation sample (abstracts), kept for the record
+validation_first_sample_*/coder_*.csv
+
+# archive made for uploading the validation tool to the server: it holds .env and answers
+validation_tool.tar.gz
+*.tar.gz
+
+# counts by Scopus author identifier, derived from the Scopus export: held back until the authors decide
+figures/authors_by_scopus_id.csv

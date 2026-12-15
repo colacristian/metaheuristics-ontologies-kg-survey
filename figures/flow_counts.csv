@@ -7,18 +7,20 @@ Records returned by scopus.csv,543
   of which pass the search rule,543
 Records returned by wos.txt,398
   of which pass the search rule,398
-Records identified,1424
-Duplicates removed,631
+Records returned by scopus_2026-12-09_corrected.csv (records not counted before),36
+  of which pass the search rule,36
+Records identified,1460
+Duplicates removed,662
 Search date,2026-12-08
-Unique records screened,793
-Records excluded,219
-  E1 the algorithmic terms are used in a non-computational sense,96
-  E2 no metaheuristic search algorithm,86
-"  E3 no ontology, knowledge graph or semantic network in the computer-science sense",28
+Unique records screened,798
+Records excluded,226
+  E1 the algorithmic terms are used in a non-computational sense,99
+  E2 no metaheuristic search algorithm,88
+"  E3 no ontology, knowledge graph or semantic network in the computer-science sense",30
 "  E4 retracted, or subject of a publisher's notice of violation of publication principles",2
   E5 another version of a study that is already included (same title and authors),7
-Studies included,574
-"  included, full text not sought yet",574
-Decisions made by a person,5
-"Decisions that are AI labels, not yet confirmed by a person",788
+Studies included,572
+"  included, full text not sought yet",572
+Decisions made by a person,33
+"Decisions that are AI labels, not yet confirmed by a person",765
 Decisions that are keyword-rule proposals only,0

@@ -1,6 +1,7 @@
 primary_role,studies,assigned_by_a_person,ai_label_only
-R1,274,1,273
-R2,10,0,10
-R3,270,3,267
-R4,20,0,20
+R1,278,16,262
+R2,8,0,8
+R3,48,2,46
+R4,21,1,20
+"background use (coupled application, no mechanism named)",217,8,209
 not assigned yet,0,,

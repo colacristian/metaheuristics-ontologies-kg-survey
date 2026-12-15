@@ -107,6 +107,15 @@ A record with role R3 belongs to the category "for or about metaheuristics" only
 when the use of the structure within the algorithm is itself the subject of the
 study. Otherwise it is a coupled application.
 
+**Background use.** R3 requires that the structure enters the search, through one
+of the mechanisms below. A coupled application whose abstract names no such
+mechanism is counted as *background use*: as far as the abstract shows, the
+structure is the data, the vocabulary or the description of the objects that the
+application optimizes, and it has no role in the search. `analysis.py counts`
+derives this label (a coupled application with role R3 and an empty mechanism);
+it is not typed by the coder. A reading of the full text may move such a study
+to R3.
+
 ### Secondary roles
 
 The roles are not mutually exclusive. Any further role whose condition holds is

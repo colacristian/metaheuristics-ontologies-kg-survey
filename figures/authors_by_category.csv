@@ -1,71 +1,71 @@
 category,author_name,studies,studies_in_category,share_percent
-matching and alignment,xue x,102,186,54.8
-matching and alignment,chen j,20,186,10.8
-matching and alignment,tsai p,15,186,8.1
-matching and alignment,lv q,10,186,5.4
-matching and alignment,vitiello a,10,186,5.4
-matching and alignment,acampora g,9,186,4.8
-matching and alignment,wang y,9,186,4.8
-matching and alignment,jiang c,8,186,4.3
-matching and alignment,zhu h,8,186,4.3
-matching and alignment,lin j,7,186,3.8
-learning and enrichment,tettamanzi a,8,46,17.4
-learning and enrichment,nguyen t,6,46,13.0
-learning and enrichment,d’amato c,3,46,6.5
-learning and enrichment,vahdati s,3,46,6.5
-learning and enrichment,bauer r,2,46,4.3
-learning and enrichment,boonchom v,2,46,4.3
-learning and enrichment,borth d,2,46,4.3
-learning and enrichment,deepak g,2,46,4.3
-learning and enrichment,dengel a,2,46,4.3
-learning and enrichment,esposito f,2,46,4.3
-maintenance,reynolds r,5,14,35.7
-maintenance,rychtyckyj n,5,14,35.7
-maintenance,lakhno v,2,14,14.3
-maintenance,sabitova n,2,14,14.3
-maintenance,tikhonov y,2,14,14.3
-maintenance,wu z,2,14,14.3
-maintenance,cao j,1,14,7.1
-maintenance,chen s,1,14,7.1
-maintenance,cheung w,1,14,7.1
-maintenance,chubaievskyi v,1,14,7.1
-graph search and similarity,gomathi r,3,28,10.7
-graph search and similarity,algergawy a,2,28,7.1
-graph search and similarity,babalou s,2,28,7.1
-graph search and similarity,bova v,2,28,7.1
-graph search and similarity,chepizhko o,2,28,7.1
-graph search and similarity,kalaycı e,2,28,7.1
-graph search and similarity,kalaycı t,2,28,7.1
-graph search and similarity,schranz m,2,28,7.1
-graph search and similarity,sharmila d,2,28,7.1
-graph search and similarity,ahmad m,1,28,3.6
-structures as individuals,contraş d,6,10,60.0
-structures as individuals,matei o,6,10,60.0
-structures as individuals,baydin a,2,10,20.0
-structures as individuals,mántaras r,2,10,20.0
-structures as individuals,pop p,2,10,20.0
-structures as individuals,costa j,1,10,10.0
-structures as individuals,favero e,1,10,10.0
-structures as individuals,mao y,1,10,10.0
-structures as individuals,ontañón s,1,10,10.0
-structures as individuals,rocha f,1,10,10.0
-for or about metaheuristics,chibaya c,5,34,14.7
-for or about metaheuristics,basto-fernandes v,3,34,8.8
-for or about metaheuristics,bhero e,3,34,8.8
-for or about metaheuristics,emmerich m,3,34,8.8
-for or about metaheuristics,li l,3,34,8.8
-for or about metaheuristics,trautmann h,3,34,8.8
-for or about metaheuristics,yevseyeva i,3,34,8.8
-for or about metaheuristics,aldana-montes j,2,34,5.9
-for or about metaheuristics,beuvron f,2,34,5.9
-for or about metaheuristics,catania c,2,34,5.9
-coupled applications,chifu v,8,256,3.1
-coupled applications,pop c,8,256,3.1
-coupled applications,salomie i,8,256,3.1
-coupled applications,deepak g,7,256,2.7
-coupled applications,liu j,7,256,2.7
-coupled applications,chen g,6,256,2.3
-coupled applications,wang c,6,256,2.3
-coupled applications,li j,5,256,2.0
-coupled applications,liu z,5,256,2.0
-coupled applications,ma h,5,256,2.0
+matching and alignment,xue x,102,190,53.7
+matching and alignment,chen j,20,190,10.5
+matching and alignment,tsai p,15,190,7.9
+matching and alignment,lv q,10,190,5.3
+matching and alignment,vitiello a,10,190,5.3
+matching and alignment,acampora g,9,190,4.7
+matching and alignment,wang y,9,190,4.7
+matching and alignment,jiang c,8,190,4.2
+matching and alignment,zhu h,8,190,4.2
+matching and alignment,lin j,7,190,3.7
+learning and enrichment,tettamanzi a,8,47,17.0
+learning and enrichment,nguyen t,6,47,12.8
+learning and enrichment,vahdati s,3,47,6.4
+learning and enrichment,bauer r,2,47,4.3
+learning and enrichment,boonchom v,2,47,4.3
+learning and enrichment,borth d,2,47,4.3
+learning and enrichment,deepak g,2,47,4.3
+learning and enrichment,dengel a,2,47,4.3
+learning and enrichment,d’amato c,2,47,4.3
+learning and enrichment,folz j,2,47,4.3
+maintenance,reynolds r,4,15,26.7
+maintenance,rychtyckyj n,4,15,26.7
+maintenance,mao y,2,15,13.3
+maintenance,wu z,2,15,13.3
+maintenance,batouche b,1,15,6.7
+maintenance,cao j,1,15,6.7
+maintenance,chen s,1,15,6.7
+maintenance,cheung w,1,15,6.7
+maintenance,chitra s,1,15,6.7
+maintenance,dong w,1,15,6.7
+graph search and similarity,gomathi r,3,25,12.0
+graph search and similarity,algergawy a,2,25,8.0
+graph search and similarity,babalou s,2,25,8.0
+graph search and similarity,bova v,2,25,8.0
+graph search and similarity,chepizhko o,2,25,8.0
+graph search and similarity,kalaycı e,2,25,8.0
+graph search and similarity,kalaycı t,2,25,8.0
+graph search and similarity,schranz m,2,25,8.0
+graph search and similarity,sharmila d,2,25,8.0
+graph search and similarity,ahmad m,1,25,4.0
+structures as individuals,contraş d,5,8,62.5
+structures as individuals,matei o,5,8,62.5
+structures as individuals,baydin a,2,8,25.0
+structures as individuals,mántaras r,2,8,25.0
+structures as individuals,pop p,2,8,25.0
+structures as individuals,costa j,1,8,12.5
+structures as individuals,favero e,1,8,12.5
+structures as individuals,ontañón s,1,8,12.5
+structures as individuals,rocha f,1,8,12.5
+structures as individuals,vălean h,1,8,12.5
+for or about metaheuristics,chibaya c,5,36,13.9
+for or about metaheuristics,basto-fernandes v,3,36,8.3
+for or about metaheuristics,bhero e,3,36,8.3
+for or about metaheuristics,emmerich m,3,36,8.3
+for or about metaheuristics,li l,3,36,8.3
+for or about metaheuristics,trautmann h,3,36,8.3
+for or about metaheuristics,yevseyeva i,3,36,8.3
+for or about metaheuristics,aldana-montes j,2,36,5.6
+for or about metaheuristics,beuvron f,2,36,5.6
+for or about metaheuristics,catania c,2,36,5.6
+coupled applications,chifu v,7,251,2.8
+coupled applications,deepak g,7,251,2.8
+coupled applications,liu j,7,251,2.8
+coupled applications,pop c,7,251,2.8
+coupled applications,salomie i,7,251,2.8
+coupled applications,chen g,6,251,2.4
+coupled applications,li y,6,251,2.4
+coupled applications,wang c,6,251,2.4
+coupled applications,li j,5,251,2.0
+coupled applications,liu z,5,251,2.0

@@ -22,6 +22,7 @@ decided by a person, how many are AI labels and how many are rule proposals.
 |---|---|
 | `document_types.csv` | Included studies per document type and category |
 | `authors_by_category.csv` | The ten most frequent author names per category (surname and first initial; names are not disambiguated) |
+| `authors_by_scopus_id.csv` | The same by Scopus author identifier, for the studies indexed in Scopus. Written only where the authors' Scopus export is present, which is not redistributed |
 | `abstract_cues.csv` | How many abstracts contain each cue of `ABSTRACT_CUES` in `analysis.py`, per category |
 
 `python3 analysis.py figures` draws `studies_per_year`, `studies_by_category` and
