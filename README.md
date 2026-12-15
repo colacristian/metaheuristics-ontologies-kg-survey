@@ -65,6 +65,7 @@ Numbers of the manuscript as of 15 December 2026. Commands are run in this folde
 | Fig. 2, studies per year | `figures/studies_by_year.csv`, `figures/studies_per_year.pdf` | `python3 analysis.py counts`, `python3 analysis.py figures` |
 | Table 4, studies by category | `figures/studies_by_category.csv` | `python3 analysis.py counts` |
 | Table 5, algorithm families by category | `figures/families_by_category.csv`; the patterns are `FAMILIES` in `classification_rules.py` | `python3 analysis.py counts` |
+| Check of the family patterns by the coders (Section 4.3) | `family_check_2026-12-15/sample_key.csv`, `sample_info.json`, `answers.csv` | filled in by the two coders |
 | Concentration of authorship (Section 4.4) | `figures/authors_by_category.csv`; the counts by Scopus author identifier need the Scopus export, which is not redistributed | `python3 analysis.py describe` |
 | Roles (Section 5) | `figures/studies_by_role.csv` | `python3 analysis.py counts` |
 | Tables 6 to 9, design choices and representative studies | compiled by hand from the studies cited in them | |

@@ -10,5 +10,20 @@
     "no family assigned": 20
   },
   "note": "Included studies with an abstract. The coders see the families that the patterns assigned; the check is of the patterns and is not blind.",
-  "how_drawn": "Included studies with an abstract, sorted by key; random.Random('20261215|family check|assigned').sample(with a family, 40) and random.Random('20261215|family check|none').sample(without a family, 20), Python 3."
+  "how_drawn": "Included studies with an abstract, sorted by key; random.Random('20261215|family check|assigned').sample(with a family, 40) and random.Random('20261215|family check|none').sample(without a family, 20), Python 3.",
+  "result": {
+    "coded_by": "coder A (C. Cola) and coder B (B. Vaduva), each alone, 15 December 2026",
+    "family_assignments_in_the_40_studies": 43,
+    "confirmed_as_a_method_of_the_study": {
+      "coder_A": 43,
+      "coder_B": 42
+    },
+    "only_mentioned": "one (genetic algorithm in 10.3233_JIFS-179650: the name of a compared system), marked by coder B and counted as not a method",
+    "listed_family_named_and_not_assigned": {
+      "coder_A": 0,
+      "coder_B": 0,
+      "studies": 60
+    },
+    "answers": "answers.csv"
+  }
 }
