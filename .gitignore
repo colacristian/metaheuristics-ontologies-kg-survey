@@ -42,3 +42,6 @@ figures/authors_by_scopus_id.csv
 
 # short quotations from abstracts on which the sensitivity readings rest
 corpus/sensitivity_reading_quotes_*.csv
+
+# exports of the validation tool (coders' sheets with abstracts, logs)
+validation_export*/

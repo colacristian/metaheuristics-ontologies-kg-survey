@@ -1,0 +1,144 @@
+{
+  "exported_at": "2026-12-15T18:26:43Z",
+  "records": 63,
+  "coders_agree_on_label": 49,
+  "coders_label_equals_label_under_test": 54,
+  "differences": [
+    {
+      "key": "W2017985429",
+      "groups": "graph search and similarity; no abstract",
+      "abstract": "no",
+      "label_under_test": "graph search and similarity",
+      "coder_A_label": "matching and alignment",
+      "coder_B_label": "graph search and similarity",
+      "coders_label": "matching and alignment",
+      "basis": "adjudicated",
+      "title": "An ant colony optimisation approach for optimising SPARQL queries by reordering triple patterns"
+    },
+    {
+      "key": "W2522912723",
+      "groups": "graph search and similarity; no abstract",
+      "abstract": "no",
+      "label_under_test": "graph search and similarity",
+      "coder_A_label": "graph search and similarity",
+      "coder_B_label": "excluded",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "Learning to Assess Linked Data Relationships Using Genetic Programming"
+    },
+    {
+      "key": "W2956208490",
+      "groups": "no abstract",
+      "abstract": "no",
+      "label_under_test": "matching and alignment",
+      "coder_A_label": "excluded",
+      "coder_B_label": "matching and alignment",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "Unsupervised genetic programming based linkage rule (UGPLR) Miner for entity linking in semantic web"
+    },
+    {
+      "key": "W4213423590",
+      "groups": "no abstract",
+      "abstract": "no",
+      "label_under_test": "learning and enrichment",
+      "coder_A_label": "excluded",
+      "coder_B_label": "learning and enrichment",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "A Simulated Annealing Meta-heuristic for Concept Learning in Description Logics"
+    },
+    {
+      "key": "W2048143242",
+      "groups": "no abstract",
+      "abstract": "no",
+      "label_under_test": "coupled applications",
+      "coder_A_label": "coupled applications",
+      "coder_B_label": "excluded",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "Using evolution strategy for cooperative focused crawling on semantic web"
+    },
+    {
+      "key": "W1570052846",
+      "groups": "maintenance; no abstract",
+      "abstract": "no",
+      "label_under_test": "maintenance",
+      "coder_A_label": "excluded",
+      "coder_B_label": "maintenance",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "Learning to re-engineer semantic networks using cultural algorithms"
+    },
+    {
+      "key": "10.1007_978-3-319-69459-7_11",
+      "groups": "graph search and similarity",
+      "abstract": "yes",
+      "label_under_test": "graph search and similarity",
+      "coder_A_label": "excluded",
+      "coder_B_label": "excluded",
+      "coders_label": "excluded",
+      "basis": "both coders",
+      "title": "A particle swarm-based approach for semantic similarity computation"
+    },
+    {
+      "key": "10.1007_978-3-319-57261-1_8",
+      "groups": "graph search and similarity",
+      "abstract": "yes",
+      "label_under_test": "graph search and similarity",
+      "coder_A_label": "graph search and similarity",
+      "coder_B_label": "excluded",
+      "coders_label": "excluded",
+      "basis": "adjudicated",
+      "title": "The combined method of semantic similarity estimation of problem oriented knowledge on the basis of evolutionary procedures"
+    },
+    {
+      "key": "10.1109_ICFEC65699.2025.00018",
+      "groups": "graph search and similarity",
+      "abstract": "yes",
+      "label_under_test": "graph search and similarity",
+      "coder_A_label": "matching and alignment",
+      "coder_B_label": "matching and alignment",
+      "coders_label": "matching and alignment",
+      "basis": "both coders",
+      "title": "Ant Colony Optimization for Data Search and Movement in the Edge-Fog-Cloud Continuum"
+    }
+  ],
+  "by_group": {
+    "role R2": {
+      "records": 5,
+      "equal": 5
+    },
+    "maintenance": {
+      "records": 9,
+      "equal": 8
+    },
+    "graph search and similarity": {
+      "records": 22,
+      "equal": 17
+    },
+    "no abstract": {
+      "records": 32,
+      "equal": 26
+    }
+  },
+  "pace": {
+    "coder_A_blind": {
+      "records": 63,
+      "minutes": 50.4,
+      "median_seconds_between_answers": 25.0
+    },
+    "coder_B_blind": {
+      "records": 63,
+      "minutes": 57.0,
+      "median_seconds_between_answers": 20.0
+    },
+    "adjudicator": {
+      "records": 14,
+      "minutes": 5.7,
+      "median_seconds_between_answers": 9.0
+    }
+  },
+  "publication_links_opened": 0,
+  "status": "Not applied to the corpus. No publication link was opened, so the 32 records without an abstract were coded from the title alone."
+}
