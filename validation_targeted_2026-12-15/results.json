@@ -140,5 +140,11 @@
     }
   },
   "publication_links_opened": 0,
-  "status": "Not applied to the corpus. No publication link was opened, so the 32 records without an abstract were coded from the title alone."
+  "status": "All 63 labels stand; nothing was changed in the corpus. No publication link was opened in the blind pass, so the 32 records without an abstract were coded from the title alone.",
+  "recheck": {
+    "records": 9,
+    "by": "the two coders, knowing the label, after the assistant pointed out conflicts with the codebook",
+    "label_under_test_kept": 9,
+    "independent_of_the_label": false
+  }
 }
