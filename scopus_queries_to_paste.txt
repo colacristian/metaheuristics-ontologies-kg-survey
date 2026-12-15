@@ -59,3 +59,20 @@ results less that of string 3.
    ran on 4 December was written differently, use yours, with the three rewritten terms.
 
 TITLE-ABS-KEY(ontolog* OR "knowledge graph*" OR "semantic network*") AND TITLE-ABS-KEY("evolutionary algorithm*" OR "evolutionary comput*" OR "evolutionary optimi*" OR "evolutionary approach*" OR "genetic algorithm*" OR "genetic programming" OR "grammatical evolution" OR metaheuristic* OR "meta-heuristic" OR "swarm intelligence" OR "particle swarm" OR "ant colony" OR "simulated annealing" OR "nature-inspired" OR "bio-inspired" OR "biologically inspired" OR memetic OR "differential evolution" OR "bee colony" OR "firefly algorithm" OR "grey wolf" OR "cuckoo search" OR "tabu search" OR "harmony search" OR "estimation of distribution" OR "evolution strateg*" OR coevolution* OR "co-evolution" OR "co-evolutionary" OR "multi-objective evolutionary" OR "multiobjective evolutionary" OR "evolutionary ontolog*") AND LANGUAGE(english) AND PUBYEAR < 2027 AND NOT ( TITLE("gene ontology") OR AUTHKEY("gene ontology") )
+
+
+EXPORTS ASKED FOR ON 15 DECEMBER 2026 (revision of the manuscript)
+   For two of the strings above the records themselves are now needed, not only the number,
+   so that they can be read against the eligibility criteria:
+
+   string 5   save the export as   scopus_2026-12-15_string5_with_gene_ontology.csv
+              The records it returns beyond those of string 3 are the "gene ontology" records
+              that the primary query leaves out by design (64 on 4 December).
+   string 9   save the export as   scopus_2026-12-15_string9_title_abs_key.csv
+              A random sample of the records it returns beyond those of string 3 will be read,
+              to estimate how many eligible studies the title and keyword restriction misses.
+
+   Run string 3 on the same day and note its number of results. Export as CSV with the same
+   fields as scopus_2026-12-09_corrected.csv: citation information, bibliographical
+   information, abstract and keywords. Put the files in this folder; files named scopus*.csv
+   are not published with the repository. These records do not enter the corpus.
