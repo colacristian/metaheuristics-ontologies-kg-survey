@@ -132,6 +132,7 @@ is the search, whose answer depends on the day it is run.
 | 9 December 2026 | Screening of the 5 records added by the corrected Scopus query; second reading of 3 records that gained an abstract | Claude Fable 5.2 (Anthropic), one instance | `ai_screening_task.md` and the 8 records | `ai_screening.csv` |
 | 9 December 2026 | Revision of the manuscript to the counts after the correction | Claude Fable 5.2 (Anthropic) | The tables in `figures/` | The manuscript |
 | 8 December 2026 | Re-check: the 160 records of the validation sample coded again, independently, twice | Claude Fable 5.2 (Anthropic), two instances | `ai_recheck/task.md` (the codebook) and the title, year, venue and abstract of the sampled records | `ai_recheck/` |
+| 15 December 2026 | Sensitivity readings: the 63 Scopus records removed by the "gene ontology" exclusion and a random sample of 140 records of the broad Scopus query, each read from title and abstract; sample drawn and estimates computed by script | Claude Fable 5.2 (Anthropic), one instance, in the conversation in which the manuscript was revised (it knew the manuscript) | `ai_screening_task.md` and the two Scopus exports of 15 December | `sensitivity_2026-12-15/`, `scripts/sensitivity_audit.py`; not checked by a person |
 
 > **To complete by the authors.** Add the rows for 3 and 4 December 2026 and for
 > any later use.

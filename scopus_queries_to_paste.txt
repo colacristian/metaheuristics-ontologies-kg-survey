@@ -76,3 +76,9 @@ EXPORTS ASKED FOR ON 15 DECEMBER 2026 (revision of the manuscript)
    fields as scopus_2026-12-09_corrected.csv: citation information, bibliographical
    information, abstract and keywords. Put the files in this folder; files named scopus*.csv
    are not published with the repository. These records do not enter the corpus.
+
+
+RESULTS, 15 December 2026 (read off Scopus by C. Cola)
+   string 3: 579 records      string 5: 643 records      string 9: 3223 records
+   Strings 5 and 9 were exported. What was done with them is in sensitivity_2026-12-15/ and in
+   review_protocol.md, section 13. Strings 6, 7 and 8 were not run again.

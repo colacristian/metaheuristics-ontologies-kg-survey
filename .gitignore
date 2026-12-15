@@ -39,3 +39,6 @@ validation_tool.tar.gz
 
 # counts by Scopus author identifier, derived from the Scopus export: held back until the authors decide
 figures/authors_by_scopus_id.csv
+
+# short quotations from abstracts on which the sensitivity readings rest
+corpus/sensitivity_reading_quotes_*.csv

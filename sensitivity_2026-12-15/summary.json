@@ -1,0 +1,95 @@
+{
+  "gene_ontology": {
+    "records_read": 63,
+    "meet_the_criteria": 43,
+    "of_which_structure_enters_the_method": 35,
+    "of_which_ontology_only_analyses_the_output": 8,
+    "role": {
+      "R3": 40,
+      "R1": 3
+    },
+    "category": {
+      "coupled applications": 29,
+      "for or about metaheuristics": 11,
+      "graph search and similarity": 3
+    },
+    "excluded_by_reason": {
+      "E3": 15,
+      "E2": 5
+    }
+  },
+  "broad_search": {
+    "seed": 20261215,
+    "strata": {
+      "conference review": {
+        "frame": 776,
+        "sampled": 20,
+        "category_of_those_meeting_the_criteria": {},
+        "meet_the_criteria": {
+          "records": 0,
+          "share": 0.0,
+          "interval_95": [
+            0.0,
+            0.168
+          ],
+          "estimate_in_frame": 0,
+          "interval_in_frame": [
+            0,
+            131
+          ]
+        },
+        "meet_the_criteria_and_structure_enters_the_method": {
+          "records": 0,
+          "share": 0.0,
+          "interval_95": [
+            0.0,
+            0.168
+          ],
+          "estimate_in_frame": 0,
+          "interval_in_frame": [
+            0,
+            131
+          ]
+        }
+      },
+      "other documents": {
+        "frame": 1830,
+        "sampled": 120,
+        "category_of_those_meeting_the_criteria": {
+          "coupled applications": 18,
+          "learning and enrichment": 3,
+          "matching and alignment": 3,
+          "graph search and similarity": 2,
+          "for or about metaheuristics": 1,
+          "maintenance": 1
+        },
+        "meet_the_criteria": {
+          "records": 28,
+          "share": 0.233,
+          "interval_95": [
+            0.161,
+            0.319
+          ],
+          "estimate_in_frame": 427,
+          "interval_in_frame": [
+            295,
+            584
+          ]
+        },
+        "meet_the_criteria_and_structure_enters_the_method": {
+          "records": 21,
+          "share": 0.175,
+          "interval_95": [
+            0.112,
+            0.255
+          ],
+          "estimate_in_frame": 320,
+          "interval_in_frame": [
+            204,
+            467
+          ]
+        }
+      }
+    }
+  }
+}
