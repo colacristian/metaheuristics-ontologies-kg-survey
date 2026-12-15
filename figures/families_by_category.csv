@@ -9,7 +9,7 @@ firefly algorithm,6,0,0,0,0,0,5,11
 artificial bee colony,2,3,0,1,0,2,5,13
 simulated annealing,7,1,0,0,0,0,4,12
 tabu search,6,0,0,0,0,0,4,10
-other swarm- or nature-inspired method,7,3,4,3,0,3,18,38
+other swarm- or nature-inspired method,7,3,5,3,0,3,18,39
 cross-cutting: multi-objective,43,2,1,1,0,6,23,76
 cross-cutting: compact,54,0,0,0,0,0,2,56
 no family named in title or abstract,,,,,,,,140
