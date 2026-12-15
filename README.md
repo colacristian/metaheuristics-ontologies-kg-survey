@@ -48,6 +48,32 @@ Three further points.
   repository. They are not the rules of the 3 December 2026 screening, and their
   accuracy has not been measured yet.
 
+## Which file reproduces which table or figure
+
+Numbers of the manuscript as of 15 December 2026. Commands are run in this folder.
+
+| In the manuscript | File | Written by |
+|---|---|---|
+| Table 1, search results; Fig. 1, flow of records | `corpus/search_log.json`, `corpus/flow_counts.txt`, `figures/flow_counts.csv` | `scripts/build_corpus.py`, `scripts/add_export.py`, `python3 analysis.py counts` |
+| Table 2, validation sample by stratum; agreement and accuracy in Section 3.5 | `validation/sample_info.json`, `validation_results.csv`, `validation/confusion_matrix.csv`, `validation/coded_labels.csv` | `python3 analysis.py validate` |
+| Labels changed after the validation (Section 3.5) | `validation/applied_labels.csv`, `validation/later_decisions.csv` | `python3 scripts/apply_labels.py`, then `python3 classification_rules.py` |
+| Targeted check (Section 3.5) | `validation_targeted_2026-12-15/results.json`, `coded_labels.csv`, `recheck_2026-12-15.csv` | `validation_tool/prepare_targeted.py` for the batch; the answers are those of the coders |
+| Stability of the AI reading (Section 3.3) | `ai_recheck/results.csv` | the two re-readings in `ai_recheck/`, statistics as for the validation |
+| Gene Ontology records (Section 3.2) and audit of the broad Scopus query (Section 3.6) | `sensitivity_2026-12-15/summary.json`, `gene_ontology_records.csv`, `broad_search_sample.csv` | `python3 scripts/sensitivity_audit.py` (with `--check` it also redraws the sample from the Scopus exports) |
+| Scopus variations of 4 December (Section 3.6) | `search_queries.txt`, `scopus_queries_to_paste.txt` | counts read off Scopus by the authors |
+| Table 3, existing surveys | compiled by hand; the survey queries are in `search_queries.txt` | |
+| Fig. 2, studies per year | `figures/studies_by_year.csv`, `figures/studies_per_year.pdf` | `python3 analysis.py counts`, `python3 analysis.py figures` |
+| Table 4, studies by category | `figures/studies_by_category.csv` | `python3 analysis.py counts` |
+| Table 5, algorithm families by category | `figures/families_by_category.csv`; the patterns are `FAMILIES` in `classification_rules.py` | `python3 analysis.py counts` |
+| Concentration of authorship (Section 4.4) | `figures/authors_by_category.csv`; the counts by Scopus author identifier need the Scopus export, which is not redistributed | `python3 analysis.py describe` |
+| Roles (Section 5) | `figures/studies_by_role.csv` | `python3 analysis.py counts` |
+| Tables 6 to 9, design choices and representative studies | compiled by hand from the studies cited in them | |
+| Table 10, mechanisms and domains of the coupled applications | `figures/mechanisms_role_R3.csv`, `figures/applications_by_domain.csv` | `python3 analysis.py counts` |
+| What the abstracts report on evaluation (Section 11); document types | `figures/abstract_cues.csv`, `figures/document_types.csv` | `python3 analysis.py describe` |
+| Table 11, OAEI Anatomy results | the result pages of the track, linked under the table | |
+
+`python3 tests/test_pipeline.py` checks that the study files, the counts and the validation files agree with each other.
+
 ## Contents
 
 ```

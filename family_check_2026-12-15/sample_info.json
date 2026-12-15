@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-15",
+  "seed": 20261215,
+  "frame": {
+    "family assigned, with abstract": 409,
+    "no family assigned, with abstract": 126
+  },
+  "sampled": {
+    "family assigned": 40,
+    "no family assigned": 20
+  },
+  "note": "Included studies with an abstract. The coders see the families that the patterns assigned; the check is of the patterns and is not blind.",
+  "how_drawn": "Included studies with an abstract, sorted by key; random.Random('20261215|family check|assigned').sample(with a family, 40) and random.Random('20261215|family check|none').sample(without a family, 20), Python 3."
+}
