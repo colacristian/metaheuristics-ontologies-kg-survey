@@ -141,7 +141,7 @@ that step 1 wrote, without searching again:
 python3 scripts/build_corpus.py --records corpus/records_all.csv --email you@university.edu --text
 ```
 
-Other options of `build_corpus.py`: `--base-query` (only the terms of Appendix A,
+Other options of `build_corpus.py`: `--base-query` (only the terms of the supplementary material S1 of the manuscript,
 without the extension terms), `--sources openalex,dblp`, `--add scopus.csv wos.txt`
 (merge record lists exported from Scopus or the Web of Science),
 `--keep-gene-ontology`, `--tdm` (publishers' text-mining links; check your
