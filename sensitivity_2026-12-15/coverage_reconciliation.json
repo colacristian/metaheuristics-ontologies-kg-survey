@@ -1,0 +1,14 @@
+{
+  "records_beyond_the_primary_query_that_match_the_corpus": 38,
+  "included_studies_among_records_of_the_primary_query": 418,
+  "included_studies_among_the_matching_records_beyond_it": 36,
+  "of_which_other_editions_of_studies_already_counted": 3,
+  "included_studies_among_records_of_the_broad_query": 451,
+  "included_studies_not_returned_by_the_broad_query": 122,
+  "included_studies": 573,
+  "share_of_eligible_studies_retrieved": {
+    "estimate": 0.514,
+    "low": 0.436,
+    "high": 0.605
+  }
+}
