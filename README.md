@@ -68,11 +68,12 @@ Numbers of the manuscript as of 16 December 2026. Commands are run in this folde
 | Check of the family patterns by the coders (Section 4.3) | `family_check_2026-12-15/sample_key.csv`, `sample_info.json`, `answers.csv` | filled in by the two coders |
 | Concentration of authorship (Section 4.4) | `figures/authors_by_category.csv`; `figures/matching_families_by_group.csv` (families named in the matching studies, with the studies of the most frequent Scopus author identifier kept apart); the counts by identifier need the Scopus export, which is not redistributed | `python3 analysis.py describe`; `python3 scripts/review9_checks.py` |
 | Roles (Section 5) | `figures/studies_by_role.csv` | `python3 analysis.py counts` |
-| Tables 6 to 9, design choices and representative studies | compiled by hand from the studies cited in them | |
-| Table 10, mechanisms and domains of the coupled applications | `figures/mechanisms_role_R3.csv`, `figures/applications_by_domain.csv`, `figures/applications_by_evidence.csv` (mechanism named, abstract that names none, no abstract) | `python3 analysis.py counts`; `python3 scripts/review9_checks.py` |
+| Tables 6 and 7, design choices and representative studies | compiled by hand from the studies cited in them | |
+| Table 8, mechanisms and domains of the coupled applications | `figures/mechanisms_role_R3.csv`, `figures/applications_by_domain.csv`, `figures/applications_by_evidence.csv` (mechanism named, abstract that names none, no abstract) | `python3 analysis.py counts`; `python3 scripts/review9_checks.py` |
 | What the abstracts report on evaluation (Section 11); document types | `figures/abstract_cues.csv`, `figures/document_types.csv` | `python3 analysis.py describe` |
-| Table 11, OAEI Anatomy results | the result pages of the track, linked under the table | |
-| Table 12, open problems | written by hand; the counts it cites are those of Sections 4 and 11 | |
+| Table 9, OAEI Anatomy results | the result pages of the track, linked under the table | |
+| Table 10, open problems | written by hand; the counts it cites are those of Sections 4 and 11 | |
+| Search strings (supplementary material S1 of the manuscript) | `search_queries.txt`, `scopus_queries_to_paste.txt` | |
 | PRISMA 2020 checklist (Section 3) | `prisma_2020_checklist.md` | written by hand |
 
 `python3 tests/test_pipeline.py` checks that the study files, the counts and the validation files agree with each other.

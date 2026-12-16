@@ -13,7 +13,7 @@ of methods is not; the reason is given each time.
 | 4 | Objectives or questions | Section 3.1 (RQ1 to RQ5) |
 | 5 | Eligibility criteria | Section 3.3; `taxonomy_codebook.md` (exclusion reasons E1 to E5) |
 | 6 | Information sources and dates | Section 3.2, Table 1 |
-| 7 | Full search strategies | Appendix A; `search_queries.txt`, `scopus_queries_to_paste.txt` |
+| 7 | Full search strategies | Supplementary material S1; `search_queries.txt`, `scopus_queries_to_paste.txt` |
 | 8 | Selection process | Section 3.3 (AI-assisted screening of titles and abstracts, records overruled by the authors); Section 3.5 (blind coding of a sample by two authors); `ai_screening_task.md`, `ai_assisted_workflow.md` |
 | 9 | Data collection process | Sections 3.3 and 3.4: one reading by an AI assistant from titles and abstracts; no full text was read for the counts |
 | 10a | Outcomes for which data were sought | Not applicable as worded: no outcomes of interventions. The items coded are in item 10b |
@@ -22,15 +22,15 @@ of methods is not; the reason is given each time.
 | 12 | Effect measures | Not applicable: no effect of an intervention is estimated |
 | 13a | Eligibility of studies for each synthesis | Section 3.4 (unit of analysis and the denominator of each count) |
 | 13b | Preparation of the data | Section 3.3 (merging and de-duplication); Section 3.5 (labels replaced after validation) |
-| 13c | Tabulation and display | Tables 4, 5 and 10; Figs. 1 and 2 |
+| 13c | Tabulation and display | Tables 4, 5 and 8; Figs. 1 and 2 |
 | 13d | Synthesis methods | Counts and shares by category, family and role; narrative synthesis by role (Sections 5 to 10). No meta-analysis |
 | 13e | Exploration of heterogeneity | Not applicable: no pooled estimate. Differences between tasks are described in Section 5 (Table 6) |
 | 13f | Sensitivity analyses | Section 3.6 (search); Section 3.5 (labels, reference); Section 4.4 (the most prolific group kept apart); Section 3.4 (secondary studies) |
 | 14 | Reporting bias | Not assessed with a formal method. Section 11.3 (reporting in abstracts) and Section 3.8 |
-| 15 | Certainty of the evidence | Not graded with a formal scheme. Section 3.5 gives the accuracy of the labels by stratum; Table 12 grades the basis of each open problem |
+| 15 | Certainty of the evidence | Not graded with a formal scheme. Section 3.5 gives the accuracy of the labels by stratum; Table 10 grades the basis of each open problem |
 | 16a | Results of the search and selection, flow diagram | Table 1, Fig. 1, Section 3.3 |
 | 16b | Studies that seem to meet the criteria and were excluded | `excluded_studies.csv` lists every excluded record with its reason; Section 3.3 names the records on which the authors overruled the assistant |
-| 17 | Characteristics of the studies | `included_studies.csv`; Tables 7 to 9 for the studies discussed |
+| 17 | Characteristics of the studies | `included_studies.csv`; Table 7 for representative studies |
 | 18 | Risk of bias in each study | Not applicable: see item 11 |
 | 19 | Results of individual studies | Sections 6 to 10 report the published results of the studies discussed; no summary statistic per study |
 | 20a | Characteristics of the contributing studies, per synthesis | Section 4 |
