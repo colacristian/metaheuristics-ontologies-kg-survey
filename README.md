@@ -197,10 +197,15 @@ section 8.
 
 ## Licence and citation
 
-> **To complete by the authors.** Choose a licence for the code and one for the
-> data, add the `LICENSE` file, and give the DOI of the archived release (for
-> example from Zenodo) once the repository is public. The manuscript's "Data
-> availability" statement should cite that DOI.
+- Program code (`analysis.py`, `classification_rules.py`, `scripts/`, `tests/`,
+  `validation_tool/`): MIT licence, file `LICENSE`.
+- Data and documents (the study lists, the validation and sensitivity files,
+  the figures, the protocol, the codebook and the other documents): Creative
+  Commons Attribution 4.0 International (CC BY 4.0), file `LICENSE-DATA.md`.
+
+To cite this material, cite the article it accompanies and give the address of
+this repository with the commit you used. No archived release with a DOI has
+been made.
 
 ## Contact
 
